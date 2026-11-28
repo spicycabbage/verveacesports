@@ -12,6 +12,7 @@ import { flyingWithGolfTrolleyLithiumBattery } from "./posts/flying-with-golf-tr
 import { howToUseRemoteControlGolfCaddy } from "./posts/how-to-use-remote-control-golf-caddy";
 import { polarizedVsPhotochromicSportLenses } from "./posts/polarized-vs-photochromic-sport-lenses";
 import { recordGolfRoundWithCameraGlasses } from "./posts/record-golf-round-with-camera-glasses";
+import { giftGuideGolfersCyclists } from "./posts/gift-guide-golfers-cyclists";
 
 export type { BlogBlock, BlogPost } from "./types";
 export {
@@ -24,6 +25,7 @@ export {
 
 /** Newest first. */
 export const BLOG_POSTS: readonly BlogPost[] = [
+  giftGuideGolfersCyclists,
   recordGolfRoundWithCameraGlasses,
   polarizedVsPhotochromicSportLenses,
   howToUseRemoteControlGolfCaddy,
