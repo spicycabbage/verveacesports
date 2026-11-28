@@ -143,7 +143,7 @@ export const bestElectricGolfPushCartsCanada: BlogPost = {
         "**Best for steep courses:** [MGI Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain), with all-terrain traction built for slopes and uneven lies.",
         "**Best tech:** [MGI Ai Navigator Halo](/products/mgi-ai-navigator-halo), with GPS hazard mapping and straight-track gyro. Add the Halo Eye for follow-me.",
         "**Best GPS push trolley:** [Motocaddy M5 GPS DHC](/products/motocaddy-m5-gps-dhc-2026). Yardages on the handle, so no rangefinder fumbling.",
-        "**Best first electric trolley:** [Motocaddy M1 DHC](/products/motocaddy-m1-dhc-2026). Easy to operate and quick to fold.",
+        "**Best first electric trolley:** [Motocaddy M1 DHC](/products/motocaddy-m1-dhc-2026). Easy to operate and quick to fold. The full split across the 2026 range is in [Motocaddy M1 vs M5 vs M7](/blog/motocaddy-m1-vs-m5-vs-m7).",
       ],
     },
     { type: "h2", text: "Buying in Canada: what to know" },

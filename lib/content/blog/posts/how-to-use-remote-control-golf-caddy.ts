@@ -31,7 +31,7 @@ export const howToUseRemoteControlGolfCaddy: BlogPost = {
     },
     {
       type: "p",
-      text: "This guide uses the [Volt Caddy Pro-S](/products/volt-caddy-pro-s) for examples, but the same approach works for MGI Zip and Ai Navigator caddies and the Motocaddy M7. Always read your own cart's manual first.",
+      text: "This guide uses the [Volt Caddy Pro-S](/products/volt-caddy-pro-s) for examples, but the same approach works for MGI Zip and Ai Navigator caddies and the Motocaddy M7. Only the M7 in that range has a handset — the [M1 vs M5 vs M7 comparison](/blog/motocaddy-m1-vs-m5-vs-m7) shows which model that is. Always read your own cart's manual first.",
     },
     { type: "h2", text: "Before your first round" },
     {
