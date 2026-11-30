@@ -1,0 +1,83 @@
+import type { BlogTranslation } from "../../translation";
+
+/** December 2026 guides. Block shape mirrors the English posts exactly. */
+export const esDec2026: Record<string, BlogTranslation> = {
+  "mgi-electric-golf-caddy-comparison": {
+    title: "Carritos de golf eléctricos MGI comparados: E-Boost, Zip y Ai Navigator",
+    metaTitle: "Carritos de golf eléctricos MGI comparados (2026)",
+    description: "Compara los carritos eléctricos de MGI, del E-Boost y el Zip X1 al Zip Navigator, el Ai Navigator GPS+ y el Halo, y elige el tuyo.",
+    excerpt: "Vendemos siete carritos MGI y un pack con seguimiento, y en fotos se parecen. La diferencia real es cómo los diriges: un botón de asistencia, el manillar, un mando o un mando con GPS.",
+    keywords: ["carrito de golf MGI", "MGI Zip Navigator", "MGI Ai Navigator Halo", "MGI Zip X5", "carrito de golf con mando Canadá", "comparativa carrito de golf eléctrico"],
+    imageAlt: "Carrito de golf con mando a distancia MGI Ai Navigator Halo junto a su mando",
+    categoryLabel: "Golf",
+    body: [
+      { type: "p", text: "La gama MGI en VerveaceSports va desde un carrito de empuje de $599.99 hasta un pack con seguimiento de $3,499, y en fotos casi todos se parecen. Lo que de verdad importa es cómo controlas el carrito. Algunos solo ayudan en las subidas, otros se dirigen con el manillar y otros se manejan con un mando mientras caminas con las manos libres." },
+      { type: "p", text: "Esta guía recorre la gama en ese orden. Los precios y las especificaciones salen de nuestras páginas de producto, revisadas el 30 de noviembre de 2026, y están en CAD. Somos distribuidor autorizado de MGI, así que las garantías que verás abajo son las de MGI." },
+      { type: "h2", text: "Cuatro formas de conducir un MGI" },
+      { type: "ul", items: [
+        "**Asistencia eléctrica:** el [E-Boost](/products/mgi-e-boost-pushcart). Lo empujas como un carrito normal y mantienes pulsado un interruptor para que te ayude en las cuestas.",
+        "**Control en el manillar:** el [Zip X1](/products/mgi-zip-x1) y el [Zip X5](/products/mgi-zip-x5). El motor hace el trabajo, tú caminas al lado y diriges con el manillar. Sin mando.",
+        "**Mando a distancia:** el [Zip Navigator](/products/mgi-zip-navigator) y el [Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain). Un mando para todas las direcciones con un alcance de 100 a 200 m.",
+        "**Mando con GPS:** el [Ai Navigator GPS+](/products/mgi-ai-navigator-gps) y el [Ai Navigator Halo](/products/mgi-ai-navigator-halo). El mismo tipo de mando, más una pantalla táctil GPS a color de 4\" con unos 40.000 campos.",
+      ] },
+      { type: "p", text: "Si aún dudas entre un carrito con mando y uno que te sigue, lee primero [Carritos con mando o con seguimiento](/blog/remote-vs-follow-me-golf-caddy)." },
+      { type: "h2", text: "E-Boost: un carrito de empuje con un empujón extra" },
+      { type: "p", text: "El [E-Boost](/products/mgi-e-boost-pushcart) ($599.99) es para golfistas a los que les gusta empujar el carrito, pero no la subida de los últimos nueve hoyos. Tiene un motor sin escobillas de 240 W y una batería de litio Click & Go de 24 V y 225 Wh, y sigue funcionando como carrito de empuje normal sin la batería. MGI lo calcula en unos 18 hoyos usando la asistencia a ratos; la autonomía depende de cuánto uses el motor, del terreno y de la temperatura." },
+      { type: "p", text: "MGI lo cubre 2 años en piezas y 2 años en la batería y el cargador." },
+      { type: "h2", text: "Zip X1 y Zip X5: caminas a su lado" },
+      { type: "p", text: "Los dos usan una batería de litio de 24 V y 250 Wh para hasta 36 hoyos y un motor de 230 W, y los dos se pliegan a 70 × 47 × 42 cm. Diriges con el manillar." },
+      { type: "ul", items: [
+        "**[Zip X1](/products/mgi-zip-x1), $999.99.** El modelo de entrada de MGI: 9 velocidades, una rueda delantera fija y una 4.ª rueda abatible. Pesa 10 kg sin batería y MGI lo considera la mejor opción por precio en campos más llanos.",
+        "**[Zip X5](/products/mgi-zip-x5), $1,499.99.** Añade freno de estacionamiento electrónico, control de velocidad en bajada, una rueda delantera giratoria con bloqueo y Controlled Distance, que envía el carrito solo de 5 a 60 m por delante. Pesa unos 1,8 kg más que el X1.",
+      ] },
+      { type: "p", text: "Si tu campo tiene cuestas de verdad, el control en bajada y el freno de estacionamiento del X5 valen los $500 de diferencia." },
+      { type: "h2", text: "Zip Navigator y Zip Navigator AT: manéjalo con el mando" },
+      { type: "p", text: "Los dos tienen dos motores de 230 W, una batería de litio de 24 V para hasta 36 hoyos, control de velocidad en bajada y un Gyroscope Straight Tracker que ayuda al carrito a mantener la línea. El mando va hacia delante, hacia atrás, a izquierda y derecha y ajusta la velocidad, con un alcance de 100 a 200 m." },
+      { type: "ul", items: [
+        "**[Zip Navigator](/products/mgi-zip-navigator), $1,999.99.** Una rueda delantera giratoria y una 4.ª rueda abatible. Es un 12 % más ligero y un 25 % más pequeño plegado que el AT, ideal para campos más llanos y maleteros pequeños.",
+        "**[Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain), $2,149.** Dos ruedas delanteras giratorias, una 5.ª rueda desplegable y dibujo todoterreno en las ruedas traseras para pendientes laterales y terreno irregular. MGI indica que la 5.ª rueda debe ir desplegada siempre que se use el carrito.",
+      ] },
+      { type: "h2", text: "Ai Navigator GPS+ y Halo: mando y GPS" },
+      { type: "p", text: "Estos dos añaden una pantalla táctil GPS a color de 4\" con unos 40.000 campos, así que tienes las distancias en el manillar. Los dos tienen protección IPX4 y hacen hasta 36 hoyos por carga." },
+      { type: "ul", items: [
+        "**[Ai Navigator GPS+](/products/mgi-ai-navigator-gps), $2,499.99.** Dos motores de 230 W, un chasis de cinco ruedas para estabilidad en pendientes, la app de MGI para mapas del campo y tarjeta de puntuación, y notificaciones del móvil por Bluetooth.",
+        "**[Ai Navigator Halo](/products/mgi-ai-navigator-halo), $2,999.** Motores sin escobillas en los bujes y Geo Protect, que frena o detiene el carrito cerca de obstáculos cartografiados. Pesa unos 2,6 kg menos que el GPS+, sus ruedas se recogen en lugar de quitarse para plegarlo, y su mando se carga por USB-C en unas 3 horas, frente a unas 6 del GPS+.",
+      ] },
+      { type: "p", text: "El [pack Halo + Halo Eye](/products/mgi-ai-navigator-halo-halo-eye-bundle) ($3,499) añade un sensor LiDAR para Follow Me, Return Home, Point-to-Point y evitación de obstáculos. Halo Eye solo funciona con el Halo." },
+      { type: "h2", text: "Los carritos MGI de un vistazo" },
+      { type: "table", caption: "Carritos de golf eléctricos MGI en VerveaceSports (precios en CAD, 30 nov. 2026)", head: ["Modelo", "Precio", "Cómo se controla", "Peso con batería", "Ideal para"], rows: [
+        ["E-Boost", "$599.99", "Empuje, con botón de asistencia", "11,35 kg", "Quien camina y quiere ayuda en las cuestas"],
+        ["Zip X1", "$999.99", "Manillar, 9 velocidades", "12,1 kg", "Campos llanos, primer carrito eléctrico"],
+        ["Zip X5", "$1,499.99", "Manillar, freno de estacionamiento, Controlled Distance", "13,9 kg", "Campos con cuestas sin mando"],
+        ["Zip Navigator", "$1,999.99", "Mando, 100 a 200 m", "15,9 kg", "Mando en campos llanos, maleteros pequeños"],
+        ["Zip Navigator AT", "$2,149", "Mando, 5.ª rueda", "16,8 kg", "Campos empinados o irregulares"],
+        ["Ai Navigator GPS+", "$2,499.99", "Mando, pantalla GPS", "17,7 kg", "Distancias y una base estable de cinco ruedas"],
+        ["Ai Navigator Halo", "$2,999", "Mando, GPS, Geo Protect", "15,1 kg", "Más funciones en un plegado más pequeño"],
+        ["Halo + Halo Eye", "$3,499", "Mando o seguimiento", "Halo 15,1 kg más el sensor", "Caminar con las manos libres"],
+      ] },
+      { type: "h2", text: "Cuál comprar" },
+      { type: "ul", items: [
+        "**Te gusta empujar, pero odias las cuestas:** E-Boost.",
+        "**Quieres motor, pero no mando:** Zip X1 para campos llanos, Zip X5 si hay pendientes.",
+        "**Quieres caminar con las manos libres:** Zip Navigator, o el AT si tu campo tiene pendientes laterales y terreno irregular.",
+        "**Quieres las distancias en el carrito:** Ai Navigator GPS+, o el Halo por Geo Protect, el chasis más ligero y la opción de añadir Halo Eye.",
+      ] },
+      { type: "p", text: "¿También comparas marcas? Consulta la [guía Motocaddy M1, M5 o M7](/blog/motocaddy-m1-vs-m5-vs-m7) y nuestra [guía de compra de carritos de golf eléctricos](/blog/best-electric-golf-push-carts-canada)." },
+      { type: "h2", text: "Elegir durante el invierno" },
+      { type: "p", text: "Diciembre es un momento tranquilo para elegir el carrito de la próxima temporada. Unas cuantas comprobaciones ahora te ahorran una devolución en primavera." },
+      { type: "ol", items: [
+        "Mide tu maletero y compáralo con las medidas plegado de la página del producto.",
+        "Piensa dónde vas a guardar el carrito. Nuestra guía sobre [cómo guardar la batería en invierno](/blog/golf-trolley-lithium-battery-winter-storage) explica cómo mantener sana una batería de litio hasta el inicio de temporada.",
+        "Registra el carrito con MGI cuando llegue. En las páginas de los Zip y los Ai Navigator, el registro es lo que activa la cobertura de 3 años en piezas y 3 años en la batería.",
+        "Revisa tu total: hay envío gratis en Canadá a partir de $500, lo que cubre todos los carritos MGI de esta guía. Los artículos sin usar en su embalaje original se pueden devolver en los 30 días siguientes a la entrega. Tienes los detalles en nuestras [preguntas frecuentes](/faq) y en la [página de garantía](/warranty).",
+      ] },
+    ],
+    faq: [
+      { q: "¿El MGI Zip X1 y el Zip X5 traen mando?", a: "No. Los dos se controlan con el manillar. Si quieres un MGI con mando, mira el Zip Navigator, el Zip Navigator AT, el Ai Navigator GPS+ o el Ai Navigator Halo." },
+      { q: "¿Qué diferencia hay entre el Zip Navigator y el Zip Navigator AT?", a: "El AT tiene dos ruedas delanteras y una 5.ª rueda para dar estabilidad en pendientes y terreno irregular. El Zip Navigator normal tiene una sola rueda delantera y es un 12 % más ligero y un 25 % más pequeño plegado." },
+      { q: "¿Puedo añadir seguimiento a cualquier carrito MGI?", a: "No. El sensor Halo Eye solo funciona con el Ai Navigator Halo, y el Halo necesita el firmware 2.1.5 o posterior. Se vende en el pack Ai Navigator Halo + Halo Eye." },
+      { q: "¿Qué garantía tienen los carritos MGI?", a: "El Zip X1, el Zip X5, el Zip Navigator, el Zip Navigator AT, el Ai Navigator GPS+ y el Halo tienen cobertura de MGI de 3 años en piezas y 3 años en la batería y el cargador, una vez registrados con MGI. El E-Boost tiene 2 años en cada caso, y Halo Eye tiene una garantía limitada aparte de 2 años." },
+      { q: "¿El envío de un carrito MGI es gratis?", a: "Sí, en Canadá. Hay envío gratis en Canadá a partir de $500, y todos los carritos MGI que vendemos superan los $500. Todos los precios están en CAD." },
+    ],
+  },
+};

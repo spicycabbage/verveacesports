@@ -1,0 +1,83 @@
+import type { BlogTranslation } from "../../translation";
+
+/** December 2026 guides. Block shape mirrors the English posts exactly. */
+export const jaDec2026: Record<string, BlogTranslation> = {
+  "mgi-electric-golf-caddy-comparison": {
+    title: "MGI電動ゴルフカート比較：E-Boost、Zip、Ai Navigator",
+    metaTitle: "MGI電動ゴルフカート比較（2026年）",
+    description: "MGIの電動カートをE-Boost、Zip X1からZip Navigator、Ai Navigator GPS+、Haloまで比較。自分に合う1台を選べます。",
+    excerpt: "当店のMGIは7台のカートとフォローミーのバンドルが1つ。写真では似て見えますが、本当の違いは操作方法です。アシストボタン、ハンドル、リモコン、GPS付きリモコンの4つです。",
+    keywords: ["MGI ゴルフカート", "MGI Zip Navigator", "MGI Ai Navigator Halo", "MGI Zip X5", "リモコン ゴルフカート カナダ", "電動ゴルフカート 比較"],
+    imageAlt: "リモコンと並んだMGI Ai Navigator Haloリモコン式ゴルフカート",
+    categoryLabel: "ゴルフ",
+    body: [
+      { type: "p", text: "VerveaceSportsのMGIラインナップは、$599.99のプッシュカートから$3,499のフォローミー・バンドルまであり、写真ではほとんど同じに見えます。大事な違いは、カートの操作方法です。上り坂だけ助けてくれるもの、ハンドルで操作するもの、そしてリモコンで動かしながら手ぶらで歩けるものがあります。" },
+      { type: "p", text: "このガイドでは、その順番でラインナップを紹介します。価格と仕様は2026年11月30日に当店の商品ページで確認したもので、CAD表示です。当店はMGIの正規販売店なので、以下の保証条件はMGI自身のものです。" },
+      { type: "h2", text: "MGIを動かす4つの方法" },
+      { type: "ul", items: [
+        "**電動アシスト：**[E-Boost](/products/mgi-e-boost-pushcart)。普通のカートのように押し、上り坂ではスイッチを押し続けるとアシストが入ります。",
+        "**ハンドル操作：**[Zip X1](/products/mgi-zip-x1)と[Zip X5](/products/mgi-zip-x5)。モーターが押してくれるので、横を歩きながらハンドルで操作します。リモコンはありません。",
+        "**リモコン操作：**[Zip Navigator](/products/mgi-zip-navigator)と[Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain)。全方向に動かせるリモコンで、到達距離は100〜200 mです。",
+        "**GPS付きリモコン：**[Ai Navigator GPS+](/products/mgi-ai-navigator-gps)と[Ai Navigator Halo](/products/mgi-ai-navigator-halo)。同じタイプのリモコンに加え、約40,000コースを収録した4インチのカラーGPSタッチスクリーンを備えています。",
+      ] },
+      { type: "p", text: "リモコン式とついてくるタイプで迷っているなら、先に[リモコン式とフォローミー式のゴルフカート比較](/blog/remote-vs-follow-me-golf-caddy)をお読みください。" },
+      { type: "h2", text: "E-Boost：アシスト付きのプッシュカート" },
+      { type: "p", text: "[E-Boost](/products/mgi-e-boost-pushcart)（$599.99）は、カートを押すのは好きでも後半の上りはつらいというゴルファー向けです。240 Wのブラシレスモーターと24 V・225 WhのClick & Goリチウムバッテリーを搭載し、バッテリーを外しても普通のプッシュカートとして使えます。MGIによると、ときどきアシストを使って約18ホール。航続距離はモーターの使い方、地形、気温によって変わります。" },
+      { type: "p", text: "MGIの保証は、部品2年、バッテリーと充電器2年です。" },
+      { type: "h2", text: "Zip X1とZip X5：横を歩くタイプ" },
+      { type: "p", text: "どちらも最大36ホールの24 V・250 Whリチウムバッテリーと230 Wモーターを備え、たたむと70 × 47 × 42 cmになります。操作はハンドルで行います。" },
+      { type: "ul", items: [
+        "**[Zip X1](/products/mgi-zip-x1)、$999.99。** MGIのエントリーモデルで、9段階の速度、固定式の前輪、折りたたみ式の4輪目を備えます。バッテリーなしで10 kg。MGIは平坦なコースでのコスパの良さを挙げています。",
+        "**[Zip X5](/products/mgi-zip-x5)、$1,499.99。** 電子パーキングブレーキ、下り坂の速度制御、ロック可能な首振り前輪、そしてカートだけを5〜60 m先へ進めるControlled Distanceが加わります。X1より約1.8 kg重くなります。",
+      ] },
+      { type: "p", text: "コースに本格的な坂があるなら、X5の下り坂制御とパーキングブレーキには$500の差額を払う価値があります。" },
+      { type: "h2", text: "Zip NavigatorとZip Navigator AT：リモコンで動かす" },
+      { type: "p", text: "どちらも230 Wのツインモーター、最大36ホールの24 Vリチウムバッテリー、下り坂の速度制御、まっすぐ進むのを助けるGyroscope Straight Trackerを備えています。リモコンで前進、後退、左右、速度調整ができ、到達距離は100〜200 mです。" },
+      { type: "ul", items: [
+        "**[Zip Navigator](/products/mgi-zip-navigator)、$1,999.99。** 首振り式の前輪が1つと、折りたたみ式の4輪目。ATより約12%軽く、たたんだサイズは25%小さいので、平坦なコースや小さめのトランクに向いています。",
+        "**[Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain)、$2,149。** 首振り式の前輪が2つ、展開式の5輪目、横傾斜や荒れた地面に強い全地形対応の後輪トレッド。MGIは、使用中は常に5輪目を出しておくよう案内しています。",
+      ] },
+      { type: "h2", text: "Ai Navigator GPS+とHalo：リモコンとGPS" },
+      { type: "p", text: "この2台には約40,000コースを収録した4インチのカラーGPSタッチスクリーンが付き、ハンドルで距離を確認できます。どちらもIPX4で、1回の充電で最大36ホールです。" },
+      { type: "ul", items: [
+        "**[Ai Navigator GPS+](/products/mgi-ai-navigator-gps)、$2,499.99。** 230 Wのツインモーター、坂道での安定性を高める5輪シャーシ、コースマップとスコア用のMGIアプリ、Bluetoothによるスマホ通知。",
+        "**[Ai Navigator Halo](/products/mgi-ai-navigator-halo)、$2,999。** ブラシレスのインホイールモーターと、地図上のハザード付近で減速または停止するGeo Protect。GPS+より約2.6 kg軽く、たたむときは車輪を外さずに格納でき、リモコンはUSB-Cで約3時間で充電できます（GPS+は約6時間）。",
+      ] },
+      { type: "p", text: "[Halo + Halo Eyeバンドル](/products/mgi-ai-navigator-halo-halo-eye-bundle)（$3,499）はLiDARセンサーを追加し、Follow Me、Return Home、Point-to-Point、障害物回避が使えます。Halo EyeはHalo専用です。" },
+      { type: "h2", text: "MGIカート早見表" },
+      { type: "table", caption: "VerveaceSportsのMGI電動ゴルフカート（価格はCAD、2026年11月30日時点）", head: ["モデル", "価格", "操作方法", "バッテリー込み重量", "向いている人"], rows: [
+        ["E-Boost", "$599.99", "手押し、アシストスイッチ", "11.35 kg", "上りだけ助けがほしい人"],
+        ["Zip X1", "$999.99", "ハンドル、9段階", "12.1 kg", "平坦なコース、初めての電動カート"],
+        ["Zip X5", "$1,499.99", "ハンドル、パーキングブレーキ、Controlled Distance", "13.9 kg", "リモコンなしで起伏のあるコース"],
+        ["Zip Navigator", "$1,999.99", "リモコン、100〜200 m", "15.9 kg", "平坦なコースでリモコン、小さめのトランク"],
+        ["Zip Navigator AT", "$2,149", "リモコン、5輪目", "16.8 kg", "急な坂や起伏の多いコース"],
+        ["Ai Navigator GPS+", "$2,499.99", "リモコン、GPS画面", "17.7 kg", "距離表示と安定した5輪ベース"],
+        ["Ai Navigator Halo", "$2,999", "リモコン、GPS、Geo Protect", "15.1 kg", "小さくたためて機能が最も多い"],
+        ["Halo + Halo Eye", "$3,499", "リモコンまたはフォローミー", "Halo 15.1 kg＋センサー", "手ぶらで歩きたい人"],
+      ] },
+      { type: "h2", text: "どれを選ぶか" },
+      { type: "ul", items: [
+        "**押すのは好きだけど坂は苦手：**E-Boost。",
+        "**モーターはほしいがリモコンはいらない：**平坦ならZip X1、坂があるならZip X5。",
+        "**手ぶらで歩きたい：**Zip Navigator。横傾斜や荒れた地面が多いコースならAT。",
+        "**カートで距離を見たい：**Ai Navigator GPS+。Geo Protect、軽いフレーム、Halo Eyeの追加を望むならHalo。",
+      ] },
+      { type: "p", text: "ブランドも比較したいなら、[Motocaddy M1・M5・M7比較ガイド](/blog/motocaddy-m1-vs-m5-vs-m7)と[電動ゴルフカート購入ガイド](/blog/best-electric-golf-push-carts-canada)もどうぞ。" },
+      { type: "h2", text: "冬のあいだに選ぶ" },
+      { type: "p", text: "12月は、来シーズンのカートを落ち着いて選べる時期です。今いくつか確認しておけば、春に返品する手間が省けます。" },
+      { type: "ol", items: [
+        "車のトランクを測り、商品ページにある折りたたみ時のサイズと比べます。",
+        "カートの保管場所を考えます。[冬のバッテリー保管](/blog/golf-trolley-lithium-battery-winter-storage)のガイドでは、シーズン開幕までリチウムバッテリーを良い状態に保つ方法を紹介しています。",
+        "届いたらMGIに製品登録をします。ZipとAi Navigatorの商品ページでは、登録によって部品3年・バッテリー3年の保証が有効になると書かれています。",
+        "合計金額を確認します。カナダ国内は$500以上で送料無料なので、ここで紹介したMGIカートはすべて対象です。未使用で元の箱に入った商品は、配達から30日以内なら返品できます。詳しくは[FAQ](/faq)と[保証ページ](/warranty)をご覧ください。",
+      ] },
+    ],
+    faq: [
+      { q: "MGI Zip X1とZip X5にリモコンは付いていますか？", a: "いいえ。どちらもハンドル操作です。リモコン式のMGIなら、Zip Navigator、Zip Navigator AT、Ai Navigator GPS+、Ai Navigator Haloをご覧ください。" },
+      { q: "Zip NavigatorとZip Navigator ATの違いは何ですか？", a: "ATは前輪が2つあり、坂や荒れた地面での安定性のために5輪目を備えています。標準のZip Navigatorは前輪が1つで、約12%軽く、たたんだサイズは25%小さくなります。" },
+      { q: "どのMGIカートにもフォローミー機能を追加できますか？", a: "いいえ。Halo EyeセンサーはAi Navigator Halo専用で、Haloにはファームウェア2.1.5以降が必要です。Ai Navigator Halo + Halo Eyeバンドルとして販売しています。" },
+      { q: "MGIカートの保証はどうなっていますか？", a: "Zip X1、Zip X5、Zip Navigator、Zip Navigator AT、Ai Navigator GPS+、Haloは、MGIに製品登録すると部品3年、バッテリーと充電器3年の保証が付きます。E-Boostはそれぞれ2年、Halo Eyeには別途2年の限定保証があります。" },
+      { q: "MGIカートの送料は無料ですか？", a: "はい、カナダ国内なら無料です。カナダ国内は$500以上で送料無料で、当店のMGIカートはすべて$500を超えています。価格はすべてCADです。" },
+    ],
+  },
+};

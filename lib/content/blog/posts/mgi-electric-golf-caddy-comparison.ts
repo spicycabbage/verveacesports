@@ -1,0 +1,90 @@
+import { KIM_CHEN } from "../author";
+import type { BlogPost } from "../types";
+
+export const mgiElectricGolfCaddyComparison: BlogPost = {
+  slug: "mgi-electric-golf-caddy-comparison",
+  title: "MGI Electric Golf Caddies Compared: E-Boost, Zip and Ai Navigator",
+  metaTitle: "MGI Electric Golf Caddies Compared (2026)",
+  description:
+    "Compare MGI's electric golf caddies, from the E-Boost and Zip X1 to the Zip Navigator, Ai Navigator GPS+ and Halo, and find the right one.",
+  excerpt:
+    "We carry seven MGI carts and a follow-me bundle, and they look alike in photos. The real split is how you steer: a boost toggle, the handle, a remote, or a remote with GPS.",
+  publishedAt: "2026-12-06",
+  category: "Golf",
+  author: KIM_CHEN,
+  keywords: ["MGI golf caddy", "MGI Zip Navigator", "MGI Ai Navigator Halo", "MGI Zip X5", "remote golf caddy Canada", "electric golf cart comparison"],
+  image: {
+    src: "/catalog/categories/electric-carts.webp",
+    alt: "MGI Ai Navigator Halo remote control golf caddy with its handset",
+  },
+  productSlugs: ["mgi-zip-x5", "mgi-zip-navigator", "mgi-zip-navigator-at-all-terrain", "mgi-ai-navigator-gps", "mgi-ai-navigator-halo", "mgi-e-boost-pushcart"],
+  body: [
+    { type: "p", text: "MGI's range at VerveaceSports runs from a $599.99 push cart to a $3,499 follow-me bundle, and in photos most of them look alike. The difference that matters is how you control the cart. Some only help on hills, some you steer with the handle, and some you drive from a remote while you walk free." },
+    { type: "p", text: "This guide goes through the lineup in that order. Prices and specs come from our product pages, checked on 30 November 2026, and are in CAD. We are an authorized retailer for MGI, so the warranty terms below are MGI's own." },
+    { type: "h2", text: "Four ways to drive an MGI" },
+    { type: "ul", items: [
+      "**Electric assist:** the [E-Boost](/products/mgi-e-boost-pushcart). You push it like a normal cart and hold a toggle for help up hills.",
+      "**Handle control:** the [Zip X1](/products/mgi-zip-x1) and [Zip X5](/products/mgi-zip-x5). The motor does the work, you walk beside it and steer with the handle. No remote.",
+      "**Remote control:** the [Zip Navigator](/products/mgi-zip-navigator) and [Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain). A full-direction remote with 100 to 200 m of range.",
+      "**Remote with GPS:** the [Ai Navigator GPS+](/products/mgi-ai-navigator-gps) and [Ai Navigator Halo](/products/mgi-ai-navigator-halo). The same kind of remote, plus a 4\" colour GPS touchscreen with about 40,000 courses.",
+    ] },
+    { type: "p", text: "If you are still deciding between a remote cart and one that follows you, read [Remote Control vs. Follow-Me Golf Caddies](/blog/remote-vs-follow-me-golf-caddy) first." },
+    { type: "h2", text: "E-Boost: a push cart with a boost" },
+    { type: "p", text: "The [E-Boost](/products/mgi-e-boost-pushcart) ($599.99) is for golfers who like pushing a cart but not the climb on the back nine. It has a 240 W brushless motor and a 24 V, 225 Wh Click & Go lithium battery, and it still works as a plain push cart with the battery removed. MGI rates it at around 18 holes of intermittent boosting, and range depends on how often you use the motor, the terrain and the temperature." },
+    { type: "p", text: "MGI covers it for 2 years on parts and 2 years on the battery and charger." },
+    { type: "h2", text: "Zip X1 and Zip X5: walk beside it" },
+    { type: "p", text: "Both use a 24 V, 250 Wh lithium battery rated for up to 36 holes and a 230 W motor, and both fold to 70 × 47 × 42 cm. You steer with the handle." },
+    { type: "ul", items: [
+      "**[Zip X1](/products/mgi-zip-x1), $999.99.** MGI's entry-level caddy: 9 speed settings, a fixed front wheel and a fold-down 4th wheel. It weighs 10 kg without the battery, and MGI calls it the better value on flatter courses.",
+      "**[Zip X5](/products/mgi-zip-x5), $1,499.99.** Adds an electronic park brake, downhill speed control, a lockable swivel front wheel and Controlled Distance, which sends the caddy 5 to 60 m ahead on its own. It is about 1.8 kg heavier than the X1.",
+    ] },
+    { type: "p", text: "If your course has real hills, the X5's downhill speed control and park brake are worth the extra $500." },
+    { type: "h2", text: "Zip Navigator and Zip Navigator AT: drive it from the remote" },
+    { type: "p", text: "Both have twin 230 W motors, a 24 V lithium battery for up to 36 holes, downhill speed control and a Gyroscope Straight Tracker that helps the caddy hold a line. The remote goes forward, reverse, left and right and sets the speed, with 100 to 200 m of range." },
+    { type: "ul", items: [
+      "**[Zip Navigator](/products/mgi-zip-navigator), $1,999.99.** One swivelling front wheel and a fold-down 4th wheel. It is about 12% lighter and 25% smaller folded than the AT, which suits flatter courses and smaller trunks.",
+      "**[Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain), $2,149.** Two swivelling front wheels, a fold-out 5th wheel and all-terrain rear tread for side slopes and rough ground. MGI says to deploy the 5th wheel whenever the caddy is in use.",
+    ] },
+    { type: "h2", text: "Ai Navigator GPS+ and Halo: remote plus GPS" },
+    { type: "p", text: "These two add a 4\" colour GPS touchscreen with about 40,000 courses, so yardages are on the handle. Both are rated IPX4 and run up to 36 holes per charge." },
+    { type: "ul", items: [
+      "**[Ai Navigator GPS+](/products/mgi-ai-navigator-gps), $2,499.99.** Twin 230 W motors, a five-wheel chassis for stability on slopes, the MGI app for course maps and scoring, and Bluetooth phone notifications.",
+      "**[Ai Navigator Halo](/products/mgi-ai-navigator-halo), $2,999.** Brushless in-hub motors and Geo Protect, which slows or stops the caddy near mapped hazards. It is about 2.6 kg lighter than the GPS+, its wheels retract instead of coming off for the fold, and its remote charges over USB-C in about 3 hours versus about 6 for the GPS+.",
+    ] },
+    { type: "p", text: "The [Halo + Halo Eye bundle](/products/mgi-ai-navigator-halo-halo-eye-bundle) ($3,499) adds a LiDAR sensor for Follow Me, Return Home, Point-to-Point and obstacle avoidance. Halo Eye works only with the Halo." },
+    { type: "h2", text: "MGI caddies at a glance" },
+    { type: "table", caption: "MGI electric golf caddies at VerveaceSports (prices in CAD, 30 Nov 2026)", head: ["Model", "Price", "How you control it", "Weight with battery", "Good fit for"], rows: [
+      ["E-Boost", "$599.99", "Push, with boost toggle", "11.35 kg", "Walkers who want help on hills"],
+      ["Zip X1", "$999.99", "Handle, 9 speeds", "12.1 kg", "Flatter courses, first electric cart"],
+      ["Zip X5", "$1,499.99", "Handle, park brake, Controlled Distance", "13.9 kg", "Hilly courses without a remote"],
+      ["Zip Navigator", "$1,999.99", "Remote, 100 to 200 m", "15.9 kg", "Remote on flatter courses, small trunks"],
+      ["Zip Navigator AT", "$2,149", "Remote, 5th wheel", "16.8 kg", "Steep or uneven courses"],
+      ["Ai Navigator GPS+", "$2,499.99", "Remote, GPS screen", "17.7 kg", "Yardages plus a stable five-wheel base"],
+      ["Ai Navigator Halo", "$2,999", "Remote, GPS, Geo Protect", "15.1 kg", "The most features in a smaller fold"],
+      ["Halo + Halo Eye", "$3,499", "Remote or follow-me", "Halo 15.1 kg plus sensor", "Hands-free walking"],
+    ] },
+    { type: "h2", text: "Which one to buy" },
+    { type: "ul", items: [
+      "**You like pushing and just hate hills:** E-Boost.",
+      "**You want the motor but not a remote:** Zip X1 for flat courses, Zip X5 if there are slopes.",
+      "**You want to walk free:** Zip Navigator, or the AT if your course has side slopes and rough ground.",
+      "**You want yardages on the cart:** Ai Navigator GPS+, or the Halo for Geo Protect, the lighter frame and the option to add Halo Eye.",
+    ] },
+    { type: "p", text: "Comparing brands too? See the [Motocaddy M1 vs M5 vs M7 guide](/blog/motocaddy-m1-vs-m5-vs-m7) and our [electric golf push cart buyer's guide](/blog/best-electric-golf-push-carts-canada)." },
+    { type: "h2", text: "Choosing over the winter" },
+    { type: "p", text: "December is a quiet time to pick next season's cart. A few checks now save a return in spring." },
+    { type: "ol", items: [
+      "Measure your trunk and compare it with the folded size on the product page.",
+      "Think about where the cart will live. Our guide to [winter battery storage](/blog/golf-trolley-lithium-battery-winter-storage) covers keeping a lithium battery healthy until opening day.",
+      "Register the caddy with MGI after it arrives. On the Zip and Ai Navigator pages, registration is what activates the 3-year parts and 3-year battery coverage.",
+      "Check your total: it's free shipping in Canada over $500, which covers every MGI caddy here. Unused items in original packaging can be returned within 30 days of delivery. Details are on our [FAQ](/faq) and [warranty page](/warranty).",
+    ] },
+  ],
+  faq: [
+    { q: "Do the MGI Zip X1 and Zip X5 come with a remote?", a: "No. Both are handle-controlled. For a remote-control MGI, look at the Zip Navigator, Zip Navigator AT, Ai Navigator GPS+ or Ai Navigator Halo." },
+    { q: "What is the difference between the Zip Navigator and the Zip Navigator AT?", a: "The AT has two front wheels and a 5th wheel for stability on slopes and rough ground. The standard Zip Navigator has a single front wheel and is about 12% lighter and 25% smaller folded." },
+    { q: "Can I add follow-me to any MGI caddy?", a: "No. The Halo Eye sensor works only with the Ai Navigator Halo, and the Halo needs firmware 2.1.5 or later. It is sold as the Ai Navigator Halo + Halo Eye bundle." },
+    { q: "What warranty do MGI caddies have?", a: "The Zip X1, Zip X5, Zip Navigator, Zip Navigator AT, Ai Navigator GPS+ and Halo are covered by MGI for 3 years on parts and 3 years on the battery and charger, once registered with MGI. The E-Boost has 2 years on each, and Halo Eye has a separate 2-year limited warranty." },
+    { q: "Is shipping free on an MGI caddy?", a: "Yes, in Canada. It's free shipping in Canada over $500, and every MGI caddy we sell is over $500. All prices are in CAD." },
+  ],
+};

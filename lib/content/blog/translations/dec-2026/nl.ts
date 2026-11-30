@@ -1,0 +1,83 @@
+import type { BlogTranslation } from "../../translation";
+
+/** December 2026 guides. Block shape mirrors the English posts exactly. */
+export const nlDec2026: Record<string, BlogTranslation> = {
+  "mgi-electric-golf-caddy-comparison": {
+    title: "Elektrische golftrolleys van MGI vergeleken: E-Boost, Zip en Ai Navigator",
+    metaTitle: "Elektrische golftrolleys van MGI vergeleken (2026)",
+    description: "Vergelijk de elektrische golftrolleys van MGI, van de E-Boost en Zip X1 tot de Zip Navigator, Ai Navigator GPS+ en Halo, en kies de juiste.",
+    excerpt: "We verkopen zeven MGI-trolleys en een follow-me-bundel, en op foto's lijken ze op elkaar. Het echte verschil is hoe je stuurt: een boostknop, de handgreep, een afstandsbediening of een afstandsbediening met gps.",
+    keywords: ["MGI golftrolley", "MGI Zip Navigator", "MGI Ai Navigator Halo", "MGI Zip X5", "golftrolley met afstandsbediening Canada", "elektrische golftrolley vergelijken"],
+    imageAlt: "MGI Ai Navigator Halo golftrolley met afstandsbediening",
+    categoryLabel: "Golf",
+    body: [
+      { type: "p", text: "Het MGI-aanbod bij VerveaceSports loopt van een duwtrolley van $599.99 tot een follow-me-bundel van $3,499, en op foto's lijken de meeste op elkaar. Het verschil dat ertoe doet, is hoe je de trolley bedient. Sommige helpen alleen bergop, sommige stuur je met de handgreep en sommige bestuur je met een afstandsbediening terwijl je vrij loopt." },
+      { type: "p", text: "Deze gids loopt het aanbod in die volgorde door. Prijzen en specificaties komen van onze productpagina's, gecontroleerd op 30 november 2026, en zijn in CAD. We zijn een erkende verkoper van MGI, dus de garantievoorwaarden hieronder zijn die van MGI zelf." },
+      { type: "h2", text: "Vier manieren om een MGI te besturen" },
+      { type: "ul", items: [
+        "**Elektrische ondersteuning:** de [E-Boost](/products/mgi-e-boost-pushcart). Je duwt hem als een gewone trolley en houdt een schakelaar ingedrukt voor hulp bergop.",
+        "**Bediening met de handgreep:** de [Zip X1](/products/mgi-zip-x1) en [Zip X5](/products/mgi-zip-x5). De motor doet het werk, jij loopt ernaast en stuurt met de handgreep. Geen afstandsbediening.",
+        "**Afstandsbediening:** de [Zip Navigator](/products/mgi-zip-navigator) en [Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain). Een afstandsbediening voor alle richtingen met een bereik van 100 tot 200 m.",
+        "**Afstandsbediening met gps:** de [Ai Navigator GPS+](/products/mgi-ai-navigator-gps) en [Ai Navigator Halo](/products/mgi-ai-navigator-halo). Hetzelfde soort afstandsbediening, plus een 4\" kleuren-touchscreen met gps en ongeveer 40.000 banen.",
+      ] },
+      { type: "p", text: "Twijfel je nog tussen een trolley met afstandsbediening en een die je volgt? Lees dan eerst [Afstandsbediening of follow-me golftrolley](/blog/remote-vs-follow-me-golf-caddy)." },
+      { type: "h2", text: "E-Boost: een duwtrolley met een duwtje in de rug" },
+      { type: "p", text: "De [E-Boost](/products/mgi-e-boost-pushcart) ($599.99) is voor golfers die graag duwen, maar niet van de klim op de back nine houden. Hij heeft een borstelloze motor van 240 W en een Click & Go-lithiumaccu van 24 V en 225 Wh, en hij werkt nog steeds als gewone duwtrolley zonder accu. MGI noemt ongeveer 18 holes met af en toe boosten; het bereik hangt af van hoe vaak je de motor gebruikt, het terrein en de temperatuur." },
+      { type: "p", text: "MGI geeft er 2 jaar garantie op onderdelen en 2 jaar op de accu en lader." },
+      { type: "h2", text: "Zip X1 en Zip X5: je loopt ernaast" },
+      { type: "p", text: "Beide hebben een lithiumaccu van 24 V en 250 Wh voor maximaal 36 holes en een motor van 230 W, en beide vouwen op tot 70 × 47 × 42 cm. Je stuurt met de handgreep." },
+      { type: "ul", items: [
+        "**[Zip X1](/products/mgi-zip-x1), $999.99.** De instaptrolley van MGI: 9 snelheden, een vast voorwiel en een uitklapbaar 4e wiel. Hij weegt 10 kg zonder accu en MGI noemt hem de beste koop voor vlakkere banen.",
+        "**[Zip X5](/products/mgi-zip-x5), $1,499.99.** Voegt een elektronische parkeerrem, snelheidsregeling bergaf, een vergrendelbaar zwenkend voorwiel en Controlled Distance toe, waarmee de trolley zelf 5 tot 60 m vooruit rijdt. Hij is ongeveer 1,8 kg zwaarder dan de X1.",
+      ] },
+      { type: "p", text: "Heeft je baan echte heuvels, dan zijn de snelheidsregeling bergaf en de parkeerrem van de X5 die $500 extra waard." },
+      { type: "h2", text: "Zip Navigator en Zip Navigator AT: besturen met de afstandsbediening" },
+      { type: "p", text: "Beide hebben twee motoren van 230 W, een lithiumaccu van 24 V voor maximaal 36 holes, snelheidsregeling bergaf en een Gyroscope Straight Tracker die de trolley helpt rechtdoor te rijden. De afstandsbediening gaat vooruit, achteruit, links en rechts en regelt de snelheid, met een bereik van 100 tot 200 m." },
+      { type: "ul", items: [
+        "**[Zip Navigator](/products/mgi-zip-navigator), $1,999.99.** Eén zwenkend voorwiel en een uitklapbaar 4e wiel. Hij is ongeveer 12% lichter en 25% kleiner opgevouwen dan de AT, wat past bij vlakkere banen en kleinere kofferbakken.",
+        "**[Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain), $2,149.** Twee zwenkende voorwielen, een uitklapbaar 5e wiel en een all-terrain profiel achter voor zijhellingen en ruw terrein. MGI zegt dat je het 5e wiel altijd uitklapt als de trolley in gebruik is.",
+      ] },
+      { type: "h2", text: "Ai Navigator GPS+ en Halo: afstandsbediening plus gps" },
+      { type: "p", text: "Deze twee voegen een 4\" kleuren-touchscreen met gps en ongeveer 40.000 banen toe, zodat de afstanden op de handgreep staan. Beide hebben IPX4 en halen tot 36 holes per lading." },
+      { type: "ul", items: [
+        "**[Ai Navigator GPS+](/products/mgi-ai-navigator-gps), $2,499.99.** Twee motoren van 230 W, een vijfwielig chassis voor stabiliteit op hellingen, de MGI-app voor baankaarten en scores, en telefoonmeldingen via Bluetooth.",
+        "**[Ai Navigator Halo](/products/mgi-ai-navigator-halo), $2,999.** Borstelloze naafmotoren en Geo Protect, dat de trolley afremt of stopt bij in kaart gebrachte hindernissen. Hij is ongeveer 2,6 kg lichter dan de GPS+, de wielen klappen in in plaats van eraf te gaan bij het opvouwen, en de afstandsbediening laadt via USB-C in ongeveer 3 uur, tegen ongeveer 6 voor de GPS+.",
+      ] },
+      { type: "p", text: "De [Halo + Halo Eye-bundel](/products/mgi-ai-navigator-halo-halo-eye-bundle) ($3,499) voegt een LiDAR-sensor toe voor Follow Me, Return Home, Point-to-Point en obstakelvermijding. Halo Eye werkt alleen met de Halo." },
+      { type: "h2", text: "MGI-trolleys in één oogopslag" },
+      { type: "table", caption: "Elektrische golftrolleys van MGI bij VerveaceSports (prijzen in CAD, 30 nov. 2026)", head: ["Model", "Prijs", "Bediening", "Gewicht met accu", "Geschikt voor"], rows: [
+        ["E-Boost", "$599.99", "Duwen, met boostschakelaar", "11,35 kg", "Lopers die hulp bergop willen"],
+        ["Zip X1", "$999.99", "Handgreep, 9 snelheden", "12,1 kg", "Vlakkere banen, eerste elektrische trolley"],
+        ["Zip X5", "$1,499.99", "Handgreep, parkeerrem, Controlled Distance", "13,9 kg", "Heuvelachtige banen zonder afstandsbediening"],
+        ["Zip Navigator", "$1,999.99", "Afstandsbediening, 100 tot 200 m", "15,9 kg", "Afstandsbediening op vlakkere banen, kleine kofferbak"],
+        ["Zip Navigator AT", "$2,149", "Afstandsbediening, 5e wiel", "16,8 kg", "Steile of oneffen banen"],
+        ["Ai Navigator GPS+", "$2,499.99", "Afstandsbediening, gps-scherm", "17,7 kg", "Afstanden plus een stabiele basis met vijf wielen"],
+        ["Ai Navigator Halo", "$2,999", "Afstandsbediening, gps, Geo Protect", "15,1 kg", "De meeste functies in een kleinere vouw"],
+        ["Halo + Halo Eye", "$3,499", "Afstandsbediening of follow-me", "Halo 15,1 kg plus sensor", "Handenvrij lopen"],
+      ] },
+      { type: "h2", text: "Welke moet je kopen" },
+      { type: "ul", items: [
+        "**Je duwt graag, maar haat heuvels:** E-Boost.",
+        "**Je wilt de motor, maar geen afstandsbediening:** Zip X1 voor vlakke banen, Zip X5 als er hellingen zijn.",
+        "**Je wilt vrij lopen:** Zip Navigator, of de AT als je baan zijhellingen en ruw terrein heeft.",
+        "**Je wilt afstanden op de trolley:** Ai Navigator GPS+, of de Halo voor Geo Protect, het lichtere frame en de optie om Halo Eye toe te voegen.",
+      ] },
+      { type: "p", text: "Vergelijk je ook merken? Bekijk de [gids Motocaddy M1 vs M5 vs M7](/blog/motocaddy-m1-vs-m5-vs-m7) en onze [koopgids voor elektrische golftrolleys](/blog/best-electric-golf-push-carts-canada)." },
+      { type: "h2", text: "Kiezen in de winter" },
+      { type: "p", text: "December is een rustige tijd om de trolley voor volgend seizoen te kiezen. Een paar controles nu besparen je een retour in het voorjaar." },
+      { type: "ol", items: [
+        "Meet je kofferbak en vergelijk die met de opgevouwen maat op de productpagina.",
+        "Bedenk waar de trolley komt te staan. Onze gids over [de accu in de winter opbergen](/blog/golf-trolley-lithium-battery-winter-storage) legt uit hoe je een lithiumaccu gezond houdt tot de eerste speeldag.",
+        "Registreer de trolley bij MGI zodra hij binnen is. Op de Zip- en Ai Navigator-pagina's is registratie wat de dekking van 3 jaar op onderdelen en 3 jaar op de accu activeert.",
+        "Kijk naar je totaal: het is gratis verzending in Canada boven $500, en dat geldt voor elke MGI-trolley hier. Ongebruikte artikelen in de originele verpakking kun je binnen 30 dagen na levering retourneren. Details staan in onze [FAQ](/faq) en op de [garantiepagina](/warranty).",
+      ] },
+    ],
+    faq: [
+      { q: "Hebben de MGI Zip X1 en Zip X5 een afstandsbediening?", a: "Nee. Beide bedien je met de handgreep. Voor een MGI met afstandsbediening kijk je naar de Zip Navigator, Zip Navigator AT, Ai Navigator GPS+ of Ai Navigator Halo." },
+      { q: "Wat is het verschil tussen de Zip Navigator en de Zip Navigator AT?", a: "De AT heeft twee voorwielen en een 5e wiel voor stabiliteit op hellingen en ruw terrein. De standaard Zip Navigator heeft één voorwiel en is ongeveer 12% lichter en 25% kleiner opgevouwen." },
+      { q: "Kan ik follow-me toevoegen aan elke MGI-trolley?", a: "Nee. De Halo Eye-sensor werkt alleen met de Ai Navigator Halo, en de Halo heeft firmware 2.1.5 of nieuwer nodig. Hij wordt verkocht als de Ai Navigator Halo + Halo Eye-bundel." },
+      { q: "Welke garantie hebben MGI-trolleys?", a: "De Zip X1, Zip X5, Zip Navigator, Zip Navigator AT, Ai Navigator GPS+ en Halo hebben bij MGI 3 jaar garantie op onderdelen en 3 jaar op de accu en lader, zodra ze bij MGI zijn geregistreerd. De E-Boost heeft 2 jaar op beide, en Halo Eye heeft een aparte beperkte garantie van 2 jaar." },
+      { q: "Is de verzending van een MGI-trolley gratis?", a: "Ja, in Canada. Het is gratis verzending in Canada boven $500, en elke MGI-trolley die we verkopen kost meer dan $500. Alle prijzen zijn in CAD." },
+    ],
+  },
+};

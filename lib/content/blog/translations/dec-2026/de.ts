@@ -1,0 +1,83 @@
+import type { BlogTranslation } from "../../translation";
+
+/** December 2026 guides. Block shape mirrors the English posts exactly. */
+export const deDec2026: Record<string, BlogTranslation> = {
+  "mgi-electric-golf-caddy-comparison": {
+    title: "Elektrische Golf-Trolleys von MGI im Vergleich: E-Boost, Zip und Ai Navigator",
+    metaTitle: "MGI Elektro-Trolleys im Vergleich (2026)",
+    description: "Vergleichen Sie die Elektro-Trolleys von MGI, vom E-Boost und Zip X1 bis zu Zip Navigator, Ai Navigator GPS+ und Halo, und finden Sie den richtigen.",
+    excerpt: "Wir führen sieben MGI-Trolleys und ein Follow-me-Bundle, und auf Fotos sehen sie sich ähnlich. Der eigentliche Unterschied ist die Steuerung: Boost-Schalter, Griff, Fernbedienung oder Fernbedienung mit GPS.",
+    keywords: ["MGI Golf-Trolley", "MGI Zip Navigator", "MGI Ai Navigator Halo", "MGI Zip X5", "Golf-Trolley mit Fernbedienung Kanada", "Elektro-Trolley Vergleich"],
+    imageAlt: "Ferngesteuerter Golf-Trolley MGI Ai Navigator Halo mit Fernbedienung",
+    categoryLabel: "Golf",
+    body: [
+      { type: "p", text: "Das MGI-Sortiment bei VerveaceSports reicht von einem Schiebe-Trolley für $599.99 bis zu einem Follow-me-Bundle für $3,499, und auf Fotos sehen die meisten gleich aus. Entscheidend ist, wie Sie den Trolley steuern. Manche helfen nur bergauf, manche lenken Sie mit dem Griff, und manche fahren Sie per Fernbedienung, während Sie frei gehen." },
+      { type: "p", text: "Dieser Ratgeber geht das Sortiment in genau dieser Reihenfolge durch. Preise und technische Daten stammen von unseren Produktseiten, geprüft am 30. November 2026, und sind in CAD. Wir sind autorisierter Händler für MGI, daher sind die Garantiebedingungen unten die von MGI selbst." },
+      { type: "h2", text: "Vier Arten, einen MGI zu fahren" },
+      { type: "ul", items: [
+        "**Elektrische Unterstützung:** der [E-Boost](/products/mgi-e-boost-pushcart). Sie schieben ihn wie einen normalen Trolley und halten einen Schalter gedrückt, um bergauf Hilfe zu bekommen.",
+        "**Steuerung am Griff:** der [Zip X1](/products/mgi-zip-x1) und der [Zip X5](/products/mgi-zip-x5). Der Motor arbeitet, Sie gehen nebenher und lenken mit dem Griff. Keine Fernbedienung.",
+        "**Fernbedienung:** der [Zip Navigator](/products/mgi-zip-navigator) und der [Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain). Eine Fernbedienung für alle Richtungen mit 100 bis 200 m Reichweite.",
+        "**Fernbedienung mit GPS:** der [Ai Navigator GPS+](/products/mgi-ai-navigator-gps) und der [Ai Navigator Halo](/products/mgi-ai-navigator-halo). Die gleiche Art Fernbedienung, dazu ein 4\"-Farb-Touchscreen mit GPS und rund 40.000 Plätzen.",
+      ] },
+      { type: "p", text: "Wenn Sie noch zwischen einem ferngesteuerten Trolley und einem, der Ihnen folgt, schwanken, lesen Sie zuerst [Ferngesteuert oder Follow-me](/blog/remote-vs-follow-me-golf-caddy)." },
+      { type: "h2", text: "E-Boost: ein Schiebe-Trolley mit Rückenwind" },
+      { type: "p", text: "Der [E-Boost](/products/mgi-e-boost-pushcart) ($599.99) ist für Golfer, die gern schieben, aber nicht den Anstieg auf den Back Nine. Er hat einen bürstenlosen 240-W-Motor und einen Click-&-Go-Lithium-Akku mit 24 V und 225 Wh und funktioniert ohne Akku weiter als normaler Schiebe-Trolley. MGI gibt rund 18 Löcher mit gelegentlichem Boost an; die Reichweite hängt davon ab, wie oft Sie den Motor nutzen, vom Gelände und von der Temperatur." },
+      { type: "p", text: "MGI gewährt 2 Jahre auf Teile und 2 Jahre auf Akku und Ladegerät." },
+      { type: "h2", text: "Zip X1 und Zip X5: Sie gehen nebenher" },
+      { type: "p", text: "Beide haben einen Lithium-Akku mit 24 V und 250 Wh für bis zu 36 Löcher und einen 230-W-Motor, und beide falten sich auf 70 × 47 × 42 cm. Gelenkt wird mit dem Griff." },
+      { type: "ul", items: [
+        "**[Zip X1](/products/mgi-zip-x1), $999.99.** Das Einstiegsmodell von MGI: 9 Geschwindigkeitsstufen, ein festes Vorderrad und ein klappbares 4. Rad. Er wiegt 10 kg ohne Akku, und MGI nennt ihn die bessere Wahl für flachere Plätze.",
+        "**[Zip X5](/products/mgi-zip-x5), $1,499.99.** Dazu kommen eine elektronische Parkbremse, eine Bergab-Geschwindigkeitsregelung, ein feststellbares Schwenkvorderrad und Controlled Distance, das den Trolley allein 5 bis 60 m vorausschickt. Er ist etwa 1,8 kg schwerer als der X1.",
+      ] },
+      { type: "p", text: "Hat Ihr Platz echte Hügel, sind Bergab-Regelung und Parkbremse des X5 die $500 Aufpreis wert." },
+      { type: "h2", text: "Zip Navigator und Zip Navigator AT: per Fernbedienung fahren" },
+      { type: "p", text: "Beide haben zwei 230-W-Motoren, einen 24-V-Lithium-Akku für bis zu 36 Löcher, eine Bergab-Geschwindigkeitsregelung und einen Gyroscope Straight Tracker, der den Trolley in der Spur hält. Die Fernbedienung fährt vorwärts, rückwärts, links und rechts und stellt die Geschwindigkeit ein, mit 100 bis 200 m Reichweite." },
+      { type: "ul", items: [
+        "**[Zip Navigator](/products/mgi-zip-navigator), $1,999.99.** Ein Schwenkvorderrad und ein klappbares 4. Rad. Er ist etwa 12 % leichter und gefaltet 25 % kleiner als der AT, passend für flachere Plätze und kleinere Kofferräume.",
+        "**[Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain), $2,149.** Zwei Schwenkvorderräder, ein ausklappbares 5. Rad und ein All-Terrain-Profil hinten für Hanglagen und unebenes Gelände. Laut MGI sollte das 5. Rad immer ausgeklappt sein, wenn der Trolley in Betrieb ist.",
+      ] },
+      { type: "h2", text: "Ai Navigator GPS+ und Halo: Fernbedienung plus GPS" },
+      { type: "p", text: "Diese beiden bringen einen 4\"-Farb-Touchscreen mit GPS und rund 40.000 Plätzen mit, die Entfernungen stehen also am Griff. Beide sind nach IPX4 geschützt und schaffen bis zu 36 Löcher pro Ladung." },
+      { type: "ul", items: [
+        "**[Ai Navigator GPS+](/products/mgi-ai-navigator-gps), $2,499.99.** Zwei 230-W-Motoren, ein Fünf-Rad-Fahrgestell für Stabilität am Hang, die MGI-App für Platzkarten und Scores sowie Handy-Benachrichtigungen per Bluetooth.",
+        "**[Ai Navigator Halo](/products/mgi-ai-navigator-halo), $2,999.** Bürstenlose Nabenmotoren und Geo Protect, das den Trolley an kartierten Hindernissen bremst oder stoppt. Er ist etwa 2,6 kg leichter als der GPS+, die Räder klappen zum Falten ein statt abgenommen zu werden, und die Fernbedienung lädt per USB-C in etwa 3 Stunden statt etwa 6 beim GPS+.",
+      ] },
+      { type: "p", text: "Das [Halo + Halo Eye Bundle](/products/mgi-ai-navigator-halo-halo-eye-bundle) ($3,499) ergänzt einen LiDAR-Sensor für Follow Me, Return Home, Point-to-Point und Hinderniserkennung. Halo Eye funktioniert nur mit dem Halo." },
+      { type: "h2", text: "MGI-Trolleys auf einen Blick" },
+      { type: "table", caption: "Elektrische Golf-Trolleys von MGI bei VerveaceSports (Preise in CAD, 30. Nov. 2026)", head: ["Modell", "Preis", "Steuerung", "Gewicht mit Akku", "Passt zu"], rows: [
+        ["E-Boost", "$599.99", "Schieben, mit Boost-Schalter", "11,35 kg", "Spieler, die bergauf Hilfe wollen"],
+        ["Zip X1", "$999.99", "Griff, 9 Stufen", "12,1 kg", "Flachere Plätze, erster Elektro-Trolley"],
+        ["Zip X5", "$1,499.99", "Griff, Parkbremse, Controlled Distance", "13,9 kg", "Hügelige Plätze ohne Fernbedienung"],
+        ["Zip Navigator", "$1,999.99", "Fernbedienung, 100 bis 200 m", "15,9 kg", "Fernbedienung auf flacheren Plätzen, kleiner Kofferraum"],
+        ["Zip Navigator AT", "$2,149", "Fernbedienung, 5. Rad", "16,8 kg", "Steile oder unebene Plätze"],
+        ["Ai Navigator GPS+", "$2,499.99", "Fernbedienung, GPS-Display", "17,7 kg", "Entfernungen plus stabile Fünf-Rad-Basis"],
+        ["Ai Navigator Halo", "$2,999", "Fernbedienung, GPS, Geo Protect", "15,1 kg", "Die meisten Funktionen in kleinerem Packmaß"],
+        ["Halo + Halo Eye", "$3,499", "Fernbedienung oder Follow-me", "Halo 15,1 kg plus Sensor", "Freihändiges Gehen"],
+      ] },
+      { type: "h2", text: "Welcher passt zu Ihnen" },
+      { type: "ul", items: [
+        "**Sie schieben gern, hassen aber Hügel:** E-Boost.",
+        "**Sie wollen den Motor, aber keine Fernbedienung:** Zip X1 für flache Plätze, Zip X5 bei Hanglagen.",
+        "**Sie wollen frei gehen:** Zip Navigator, oder der AT, wenn Ihr Platz Hanglagen und unebenes Gelände hat.",
+        "**Sie wollen Entfernungen am Trolley:** Ai Navigator GPS+, oder der Halo für Geo Protect, den leichteren Rahmen und die Option auf Halo Eye.",
+      ] },
+      { type: "p", text: "Vergleichen Sie auch Marken? Lesen Sie den [Ratgeber Motocaddy M1, M5 oder M7](/blog/motocaddy-m1-vs-m5-vs-m7) und unseren [Kaufratgeber für elektrische Golf-Trolleys](/blog/best-electric-golf-push-carts-canada)." },
+      { type: "h2", text: "Im Winter auswählen" },
+      { type: "p", text: "Der Dezember ist eine ruhige Zeit, um den Trolley für die nächste Saison auszusuchen. Ein paar Prüfungen jetzt ersparen eine Rücksendung im Frühjahr." },
+      { type: "ol", items: [
+        "Messen Sie Ihren Kofferraum und vergleichen Sie ihn mit dem Faltmaß auf der Produktseite.",
+        "Überlegen Sie, wo der Trolley stehen wird. Unser Ratgeber zur [Akku-Lagerung im Winter](/blog/golf-trolley-lithium-battery-winter-storage) erklärt, wie ein Lithium-Akku bis zum Saisonstart fit bleibt.",
+        "Registrieren Sie den Trolley nach der Lieferung bei MGI. Auf den Zip- und Ai-Navigator-Seiten aktiviert erst die Registrierung die 3 Jahre auf Teile und 3 Jahre auf den Akku.",
+        "Prüfen Sie Ihre Summe: Es gibt kostenlosen Versand in Kanada ab $500, das gilt für jeden MGI-Trolley hier. Unbenutzte Artikel in Originalverpackung können innerhalb von 30 Tagen nach Lieferung zurückgegeben werden. Details finden Sie in unseren [FAQ](/faq) und auf der [Garantieseite](/warranty).",
+      ] },
+    ],
+    faq: [
+      { q: "Haben der MGI Zip X1 und Zip X5 eine Fernbedienung?", a: "Nein. Beide werden am Griff gesteuert. Für einen ferngesteuerten MGI kommen der Zip Navigator, Zip Navigator AT, Ai Navigator GPS+ oder Ai Navigator Halo infrage." },
+      { q: "Was ist der Unterschied zwischen Zip Navigator und Zip Navigator AT?", a: "Der AT hat zwei Vorderräder und ein 5. Rad für Stabilität am Hang und auf unebenem Gelände. Der normale Zip Navigator hat ein Vorderrad und ist etwa 12 % leichter und gefaltet 25 % kleiner." },
+      { q: "Kann ich jeden MGI-Trolley um Follow-me erweitern?", a: "Nein. Der Halo-Eye-Sensor funktioniert nur mit dem Ai Navigator Halo, und der Halo braucht Firmware 2.1.5 oder neuer. Er wird als Ai Navigator Halo + Halo Eye Bundle verkauft." },
+      { q: "Welche Garantie haben MGI-Trolleys?", a: "Zip X1, Zip X5, Zip Navigator, Zip Navigator AT, Ai Navigator GPS+ und Halo haben bei MGI 3 Jahre auf Teile und 3 Jahre auf Akku und Ladegerät, sobald sie bei MGI registriert sind. Der E-Boost hat jeweils 2 Jahre, und Halo Eye hat eine eigene eingeschränkte Garantie von 2 Jahren." },
+      { q: "Ist der Versand eines MGI-Trolleys kostenlos?", a: "Ja, in Kanada. Es gibt kostenlosen Versand in Kanada ab $500, und jeder MGI-Trolley, den wir verkaufen, kostet mehr als $500. Alle Preise sind in CAD." },
+    ],
+  },
+};

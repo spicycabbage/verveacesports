@@ -18,16 +18,24 @@ import { jaNov2026 } from "./nov-2026/ja";
 import { nlNov2026 } from "./nov-2026/nl";
 import { ptPTNov2026 } from "./nov-2026/pt-PT";
 import { zhCNNov2026 } from "./nov-2026/zh-CN";
+import { deDec2026 } from "./dec-2026/de";
+import { esDec2026 } from "./dec-2026/es";
+import { frDec2026 } from "./dec-2026/fr";
+import { itDec2026 } from "./dec-2026/it";
+import { jaDec2026 } from "./dec-2026/ja";
+import { nlDec2026 } from "./dec-2026/nl";
+import { ptPTDec2026 } from "./dec-2026/pt-PT";
+import { zhCNDec2026 } from "./dec-2026/zh-CN";
 
 export const BLOG_TRANSLATIONS: Record<Exclude<Locale, "en">, Record<string, BlogTranslation>> = {
-  nl: { ...nl, ...nlNov2026 },
-  fr: { ...fr, ...frNov2026 },
-  de: { ...de, ...deNov2026 },
-  es: { ...es, ...esNov2026 },
-  it: { ...it, ...itNov2026 },
-  "pt-PT": { ...ptPT, ...ptPTNov2026 },
-  ja: { ...ja, ...jaNov2026 },
-  "zh-CN": { ...zhCN, ...zhCNNov2026 },
+  nl: { ...nl, ...nlNov2026, ...nlDec2026 },
+  fr: { ...fr, ...frNov2026, ...frDec2026 },
+  de: { ...de, ...deNov2026, ...deDec2026 },
+  es: { ...es, ...esNov2026, ...esDec2026 },
+  it: { ...it, ...itNov2026, ...itDec2026 },
+  "pt-PT": { ...ptPT, ...ptPTNov2026, ...ptPTDec2026 },
+  ja: { ...ja, ...jaNov2026, ...jaDec2026 },
+  "zh-CN": { ...zhCN, ...zhCNNov2026, ...zhCNDec2026 },
 };
 
 function sameShape(en: BlogBlock, tr: BlogBlock): boolean {

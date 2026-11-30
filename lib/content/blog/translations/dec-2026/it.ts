@@ -1,0 +1,83 @@
+import type { BlogTranslation } from "../../translation";
+
+/** December 2026 guides. Block shape mirrors the English posts exactly. */
+export const itDec2026: Record<string, BlogTranslation> = {
+  "mgi-electric-golf-caddy-comparison": {
+    title: "Carrelli da golf elettrici MGI a confronto: E-Boost, Zip e Ai Navigator",
+    metaTitle: "Carrelli da golf elettrici MGI a confronto (2026)",
+    description: "Confronta i carrelli elettrici MGI, dall'E-Boost e dallo Zip X1 allo Zip Navigator, all'Ai Navigator GPS+ e all'Halo, e scegli quello giusto.",
+    excerpt: "Vendiamo sette carrelli MGI e un bundle con funzione follow-me, e in foto si somigliano. La vera differenza è come li guidi: un pulsante di assistenza, la maniglia, un telecomando o un telecomando con GPS.",
+    keywords: ["carrello da golf MGI", "MGI Zip Navigator", "MGI Ai Navigator Halo", "MGI Zip X5", "carrello da golf radiocomandato Canada", "confronto carrelli da golf elettrici"],
+    imageAlt: "Carrello da golf radiocomandato MGI Ai Navigator Halo con il suo telecomando",
+    categoryLabel: "Golf",
+    body: [
+      { type: "p", text: "La gamma MGI di VerveaceSports va da un carrello a spinta da $599.99 a un bundle follow-me da $3,499, e in foto quasi tutti sembrano uguali. Quello che conta davvero è come controlli il carrello. Alcuni aiutano solo in salita, altri li guidi con la maniglia e altri li comandi con un telecomando mentre cammini a mani libere." },
+      { type: "p", text: "Questa guida passa in rassegna la gamma in quest'ordine. Prezzi e specifiche vengono dalle nostre pagine prodotto, verificate il 30 novembre 2026, e sono in CAD. Siamo rivenditore autorizzato MGI, quindi le garanzie indicate sotto sono quelle di MGI." },
+      { type: "h2", text: "Quattro modi di guidare un MGI" },
+      { type: "ul", items: [
+        "**Assistenza elettrica:** l'[E-Boost](/products/mgi-e-boost-pushcart). Lo spingi come un normale carrello e tieni premuto un interruttore per farti aiutare in salita.",
+        "**Controllo dalla maniglia:** lo [Zip X1](/products/mgi-zip-x1) e lo [Zip X5](/products/mgi-zip-x5). Il motore fa il lavoro, tu cammini accanto e guidi con la maniglia. Niente telecomando.",
+        "**Telecomando:** lo [Zip Navigator](/products/mgi-zip-navigator) e lo [Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain). Un telecomando in tutte le direzioni con una portata da 100 a 200 m.",
+        "**Telecomando con GPS:** l'[Ai Navigator GPS+](/products/mgi-ai-navigator-gps) e l'[Ai Navigator Halo](/products/mgi-ai-navigator-halo). Lo stesso tipo di telecomando, più un touchscreen GPS a colori da 4\" con circa 40.000 campi.",
+      ] },
+      { type: "p", text: "Se sei ancora indeciso tra un carrello radiocomandato e uno che ti segue, leggi prima [Carrelli radiocomandati o follow-me](/blog/remote-vs-follow-me-golf-caddy)." },
+      { type: "h2", text: "E-Boost: un carrello a spinta con una spinta in più" },
+      { type: "p", text: "L'[E-Boost](/products/mgi-e-boost-pushcart) ($599.99) è per chi ama spingere il carrello ma non la salita delle ultime nove buche. Ha un motore brushless da 240 W e una batteria al litio Click & Go da 24 V e 225 Wh, e funziona ancora come normale carrello a spinta anche senza batteria. MGI indica circa 18 buche con assistenza intermittente; l'autonomia dipende da quanto usi il motore, dal terreno e dalla temperatura." },
+      { type: "p", text: "MGI lo copre per 2 anni sui componenti e 2 anni su batteria e caricabatterie." },
+      { type: "h2", text: "Zip X1 e Zip X5: cammini al suo fianco" },
+      { type: "p", text: "Entrambi usano una batteria al litio da 24 V e 250 Wh per un massimo di 36 buche e un motore da 230 W, ed entrambi si chiudono a 70 × 47 × 42 cm. Si guidano con la maniglia." },
+      { type: "ul", items: [
+        "**[Zip X1](/products/mgi-zip-x1), $999.99.** Il modello d'ingresso di MGI: 9 velocità, una ruota anteriore fissa e una 4ª ruota ribaltabile. Pesa 10 kg senza batteria e MGI lo considera la scelta più conveniente sui percorsi più pianeggianti.",
+        "**[Zip X5](/products/mgi-zip-x5), $1,499.99.** Aggiunge freno di stazionamento elettronico, controllo della velocità in discesa, ruota anteriore piroettante bloccabile e Controlled Distance, che manda il carrello da solo da 5 a 60 m avanti. Pesa circa 1,8 kg più dello X1.",
+      ] },
+      { type: "p", text: "Se il tuo campo ha salite vere, il controllo in discesa e il freno di stazionamento dello X5 valgono i $500 in più." },
+      { type: "h2", text: "Zip Navigator e Zip Navigator AT: guidalo con il telecomando" },
+      { type: "p", text: "Entrambi hanno due motori da 230 W, una batteria al litio da 24 V per un massimo di 36 buche, controllo della velocità in discesa e un Gyroscope Straight Tracker che aiuta il carrello a tenere la linea. Il telecomando va avanti, indietro, a sinistra e a destra e regola la velocità, con una portata da 100 a 200 m." },
+      { type: "ul", items: [
+        "**[Zip Navigator](/products/mgi-zip-navigator), $1,999.99.** Una ruota anteriore piroettante e una 4ª ruota ribaltabile. È circa il 12% più leggero e il 25% più piccolo da chiuso rispetto all'AT, adatto a percorsi più pianeggianti e bagagliai piccoli.",
+        "**[Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain), $2,149.** Due ruote anteriori piroettanti, una 5ª ruota estraibile e battistrada posteriore all-terrain per pendenze laterali e terreni irregolari. MGI dice di aprire la 5ª ruota ogni volta che il carrello è in uso.",
+      ] },
+      { type: "h2", text: "Ai Navigator GPS+ e Halo: telecomando più GPS" },
+      { type: "p", text: "Questi due aggiungono un touchscreen GPS a colori da 4\" con circa 40.000 campi, così le distanze sono sulla maniglia. Entrambi hanno protezione IPX4 e arrivano a 36 buche per carica." },
+      { type: "ul", items: [
+        "**[Ai Navigator GPS+](/products/mgi-ai-navigator-gps), $2,499.99.** Due motori da 230 W, un telaio a cinque ruote per la stabilità in pendenza, l'app MGI per mappe del campo e punteggio e le notifiche del telefono via Bluetooth.",
+        "**[Ai Navigator Halo](/products/mgi-ai-navigator-halo), $2,999.** Motori brushless nei mozzi e Geo Protect, che rallenta o ferma il carrello vicino agli ostacoli mappati. È circa 2,6 kg più leggero del GPS+, le ruote rientrano invece di staccarsi per la chiusura, e il telecomando si ricarica via USB-C in circa 3 ore, contro circa 6 del GPS+.",
+      ] },
+      { type: "p", text: "Il [bundle Halo + Halo Eye](/products/mgi-ai-navigator-halo-halo-eye-bundle) ($3,499) aggiunge un sensore LiDAR per Follow Me, Return Home, Point-to-Point ed evitamento ostacoli. Halo Eye funziona solo con l'Halo." },
+      { type: "h2", text: "I carrelli MGI in sintesi" },
+      { type: "table", caption: "Carrelli da golf elettrici MGI su VerveaceSports (prezzi in CAD, 30 nov. 2026)", head: ["Modello", "Prezzo", "Come si controlla", "Peso con batteria", "Ideale per"], rows: [
+        ["E-Boost", "$599.99", "A spinta, con pulsante di assistenza", "11,35 kg", "Chi cammina e vuole aiuto in salita"],
+        ["Zip X1", "$999.99", "Maniglia, 9 velocità", "12,1 kg", "Percorsi pianeggianti, primo carrello elettrico"],
+        ["Zip X5", "$1,499.99", "Maniglia, freno di stazionamento, Controlled Distance", "13,9 kg", "Percorsi collinari senza telecomando"],
+        ["Zip Navigator", "$1,999.99", "Telecomando, da 100 a 200 m", "15,9 kg", "Telecomando su percorsi pianeggianti, bagagliai piccoli"],
+        ["Zip Navigator AT", "$2,149", "Telecomando, 5ª ruota", "16,8 kg", "Percorsi ripidi o irregolari"],
+        ["Ai Navigator GPS+", "$2,499.99", "Telecomando, schermo GPS", "17,7 kg", "Distanze e una base stabile a cinque ruote"],
+        ["Ai Navigator Halo", "$2,999", "Telecomando, GPS, Geo Protect", "15,1 kg", "Più funzioni in un ingombro ridotto"],
+        ["Halo + Halo Eye", "$3,499", "Telecomando o follow-me", "Halo 15,1 kg più il sensore", "Camminare a mani libere"],
+      ] },
+      { type: "h2", text: "Quale comprare" },
+      { type: "ul", items: [
+        "**Ti piace spingere ma odi le salite:** E-Boost.",
+        "**Vuoi il motore ma non il telecomando:** Zip X1 per percorsi pianeggianti, Zip X5 se ci sono pendenze.",
+        "**Vuoi camminare a mani libere:** Zip Navigator, o l'AT se il tuo campo ha pendenze laterali e terreni irregolari.",
+        "**Vuoi le distanze sul carrello:** Ai Navigator GPS+, o l'Halo per Geo Protect, il telaio più leggero e la possibilità di aggiungere Halo Eye.",
+      ] },
+      { type: "p", text: "Stai confrontando anche le marche? Leggi la [guida Motocaddy M1, M5 o M7](/blog/motocaddy-m1-vs-m5-vs-m7) e la nostra [guida all'acquisto dei carrelli da golf elettrici](/blog/best-electric-golf-push-carts-canada)." },
+      { type: "h2", text: "Scegliere durante l'inverno" },
+      { type: "p", text: "Dicembre è un periodo tranquillo per scegliere il carrello della prossima stagione. Qualche controllo adesso ti evita un reso in primavera." },
+      { type: "ol", items: [
+        "Misura il bagagliaio e confrontalo con le dimensioni da chiuso indicate nella pagina prodotto.",
+        "Pensa a dove terrai il carrello. La nostra guida su [come conservare la batteria d'inverno](/blog/golf-trolley-lithium-battery-winter-storage) spiega come mantenere in salute una batteria al litio fino all'apertura della stagione.",
+        "Registra il carrello presso MGI appena arriva. Sulle pagine Zip e Ai Navigator è la registrazione ad attivare la copertura di 3 anni sui componenti e 3 anni sulla batteria.",
+        "Controlla il totale: la spedizione è gratuita in Canada sopra i $500, e questo copre ogni carrello MGI di questa guida. Gli articoli non usati nella confezione originale si possono restituire entro 30 giorni dalla consegna. I dettagli sono nelle nostre [FAQ](/faq) e nella [pagina della garanzia](/warranty).",
+      ] },
+    ],
+    faq: [
+      { q: "MGI Zip X1 e Zip X5 hanno il telecomando?", a: "No. Entrambi si controllano dalla maniglia. Per un MGI radiocomandato, guarda lo Zip Navigator, lo Zip Navigator AT, l'Ai Navigator GPS+ o l'Ai Navigator Halo." },
+      { q: "Che differenza c'è tra Zip Navigator e Zip Navigator AT?", a: "L'AT ha due ruote anteriori e una 5ª ruota per la stabilità in pendenza e su terreni irregolari. Lo Zip Navigator standard ha una sola ruota anteriore ed è circa il 12% più leggero e il 25% più piccolo da chiuso." },
+      { q: "Posso aggiungere il follow-me a qualsiasi carrello MGI?", a: "No. Il sensore Halo Eye funziona solo con l'Ai Navigator Halo, e l'Halo richiede il firmware 2.1.5 o successivo. È venduto nel bundle Ai Navigator Halo + Halo Eye." },
+      { q: "Che garanzia hanno i carrelli MGI?", a: "Zip X1, Zip X5, Zip Navigator, Zip Navigator AT, Ai Navigator GPS+ e Halo sono coperti da MGI per 3 anni sui componenti e 3 anni su batteria e caricabatterie, una volta registrati presso MGI. L'E-Boost ha 2 anni per ciascuno, e Halo Eye ha una garanzia limitata separata di 2 anni." },
+      { q: "La spedizione di un carrello MGI è gratuita?", a: "Sì, in Canada. La spedizione è gratuita in Canada sopra i $500, e ogni carrello MGI che vendiamo supera i $500. Tutti i prezzi sono in CAD." },
+    ],
+  },
+};

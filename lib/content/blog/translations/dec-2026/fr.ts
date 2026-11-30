@@ -1,0 +1,83 @@
+import type { BlogTranslation } from "../../translation";
+
+/** December 2026 guides. Block shape mirrors the English posts exactly. */
+export const frDec2026: Record<string, BlogTranslation> = {
+  "mgi-electric-golf-caddy-comparison": {
+    title: "Chariots de golf électriques MGI comparés : E-Boost, Zip et Ai Navigator",
+    metaTitle: "Chariots de golf électriques MGI comparés (2026)",
+    description: "Comparez les chariots électriques MGI, du E-Boost et du Zip X1 au Zip Navigator, à l'Ai Navigator GPS+ et au Halo, et trouvez le bon.",
+    excerpt: "Nous offrons sept chariots MGI et un ensemble « suivez-moi », et ils se ressemblent en photo. La vraie différence, c'est la façon de les diriger : un bouton d'assistance, la poignée, une télécommande ou une télécommande avec GPS.",
+    keywords: ["chariot de golf MGI", "MGI Zip Navigator", "MGI Ai Navigator Halo", "MGI Zip X5", "chariot de golf télécommandé Canada", "comparatif chariot de golf électrique"],
+    imageAlt: "Chariot de golf télécommandé MGI Ai Navigator Halo avec sa télécommande",
+    categoryLabel: "Golf",
+    body: [
+      { type: "p", text: "La gamme MGI chez VerveaceSports va d'un chariot à pousser à $599.99 jusqu'à un ensemble « suivez-moi » à $3,499, et en photo, la plupart se ressemblent. Ce qui compte vraiment, c'est la façon de contrôler le chariot. Certains aident seulement dans les montées, d'autres se dirigent avec la poignée, et d'autres se pilotent avec une télécommande pendant que vous marchez les mains libres." },
+      { type: "p", text: "Ce guide passe la gamme en revue dans cet ordre. Les prix et caractéristiques viennent de nos pages produits, vérifiées le 30 novembre 2026, et sont en CAD. Nous sommes un détaillant autorisé MGI; les garanties décrites plus bas sont donc celles de MGI." },
+      { type: "h2", text: "Quatre façons de conduire un MGI" },
+      { type: "ul", items: [
+        "**Assistance électrique :** le [E-Boost](/products/mgi-e-boost-pushcart). Vous le poussez comme un chariot ordinaire et vous maintenez un interrupteur pour avoir de l'aide dans les côtes.",
+        "**Contrôle à la poignée :** les [Zip X1](/products/mgi-zip-x1) et [Zip X5](/products/mgi-zip-x5). Le moteur fait le travail, vous marchez à côté et dirigez avec la poignée. Pas de télécommande.",
+        "**Télécommande :** les [Zip Navigator](/products/mgi-zip-navigator) et [Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain). Une télécommande toutes directions d'une portée de 100 à 200 m.",
+        "**Télécommande avec GPS :** les [Ai Navigator GPS+](/products/mgi-ai-navigator-gps) et [Ai Navigator Halo](/products/mgi-ai-navigator-halo). Le même genre de télécommande, plus un écran tactile GPS couleur de 4 po avec environ 40 000 parcours.",
+      ] },
+      { type: "p", text: "Si vous hésitez encore entre un chariot télécommandé et un chariot qui vous suit, lisez d'abord [Chariots télécommandés ou « suivez-moi »](/blog/remote-vs-follow-me-golf-caddy)." },
+      { type: "h2", text: "E-Boost : un chariot à pousser avec un coup de pouce" },
+      { type: "p", text: "Le [E-Boost](/products/mgi-e-boost-pushcart) ($599.99) s'adresse aux golfeurs qui aiment pousser leur chariot, mais pas la montée du retour. Il a un moteur sans balais de 240 W et une batterie au lithium Click & Go de 24 V et 225 Wh, et il fonctionne encore comme un simple chariot à pousser sans la batterie. MGI l'évalue à environ 18 trous d'assistance intermittente; l'autonomie dépend de l'utilisation du moteur, du terrain et de la température." },
+      { type: "p", text: "MGI le couvre 2 ans sur les pièces et 2 ans sur la batterie et le chargeur." },
+      { type: "h2", text: "Zip X1 et Zip X5 : vous marchez à côté" },
+      { type: "p", text: "Les deux utilisent une batterie au lithium de 24 V et 250 Wh, conçue pour jusqu'à 36 trous, et un moteur de 230 W, et les deux se plient à 70 × 47 × 42 cm. Vous dirigez avec la poignée." },
+      { type: "ul", items: [
+        "**[Zip X1](/products/mgi-zip-x1), $999.99.** Le chariot d'entrée de gamme de MGI : 9 vitesses, une roue avant fixe et une 4e roue rabattable. Il pèse 10 kg sans la batterie, et MGI le présente comme le meilleur rapport qualité-prix sur les parcours plus plats.",
+        "**[Zip X5](/products/mgi-zip-x5), $1,499.99.** Ajoute un frein de stationnement électronique, le contrôle de vitesse en descente, une roue avant pivotante verrouillable et la fonction Controlled Distance, qui envoie le chariot seul de 5 à 60 m devant. Il pèse environ 1,8 kg de plus que le X1.",
+      ] },
+      { type: "p", text: "Si votre parcours a de vraies côtes, le contrôle en descente et le frein de stationnement du X5 valent les $500 de plus." },
+      { type: "h2", text: "Zip Navigator et Zip Navigator AT : pilotez-le à distance" },
+      { type: "p", text: "Les deux ont deux moteurs de 230 W, une batterie au lithium de 24 V pour jusqu'à 36 trous, le contrôle de vitesse en descente et un Gyroscope Straight Tracker qui aide le chariot à garder sa ligne. La télécommande avance, recule, tourne à gauche et à droite et règle la vitesse, avec une portée de 100 à 200 m." },
+      { type: "ul", items: [
+        "**[Zip Navigator](/products/mgi-zip-navigator), $1,999.99.** Une roue avant pivotante et une 4e roue rabattable. Il est environ 12 % plus léger et 25 % plus compact plié que l'AT, ce qui convient aux parcours plus plats et aux petits coffres.",
+        "**[Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain), $2,149.** Deux roues avant pivotantes, une 5e roue dépliable et des pneus arrière tout-terrain pour les dévers et les terrains accidentés. MGI recommande de déployer la 5e roue chaque fois que le chariot est utilisé.",
+      ] },
+      { type: "h2", text: "Ai Navigator GPS+ et Halo : télécommande et GPS" },
+      { type: "p", text: "Ces deux modèles ajoutent un écran tactile GPS couleur de 4 po avec environ 40 000 parcours, donc les distances sont sur la poignée. Les deux sont classés IPX4 et font jusqu'à 36 trous par charge." },
+      { type: "ul", items: [
+        "**[Ai Navigator GPS+](/products/mgi-ai-navigator-gps), $2,499.99.** Deux moteurs de 230 W, un châssis à cinq roues pour la stabilité dans les pentes, l'application MGI pour les cartes de parcours et le pointage, et les notifications du téléphone par Bluetooth.",
+        "**[Ai Navigator Halo](/products/mgi-ai-navigator-halo), $2,999.** Des moteurs sans balais intégrés aux moyeux et Geo Protect, qui ralentit ou arrête le chariot près des obstacles cartographiés. Il est environ 2,6 kg plus léger que le GPS+, ses roues se rétractent au lieu de s'enlever pour le pliage, et sa télécommande se recharge par USB-C en environ 3 heures, contre environ 6 pour le GPS+.",
+      ] },
+      { type: "p", text: "L'[ensemble Halo + Halo Eye](/products/mgi-ai-navigator-halo-halo-eye-bundle) ($3,499) ajoute un capteur LiDAR pour les modes Follow Me, Return Home, Point-to-Point et l'évitement d'obstacles. Le Halo Eye fonctionne seulement avec le Halo." },
+      { type: "h2", text: "Les chariots MGI en un coup d'œil" },
+      { type: "table", caption: "Chariots de golf électriques MGI chez VerveaceSports (prix en CAD, 30 nov. 2026)", head: ["Modèle", "Prix", "Contrôle", "Poids avec batterie", "Idéal pour"], rows: [
+        ["E-Boost", "$599.99", "À pousser, bouton d'assistance", "11,35 kg", "Marcheurs qui veulent de l'aide dans les côtes"],
+        ["Zip X1", "$999.99", "Poignée, 9 vitesses", "12,1 kg", "Parcours plus plats, premier chariot électrique"],
+        ["Zip X5", "$1,499.99", "Poignée, frein de stationnement, Controlled Distance", "13,9 kg", "Parcours vallonnés sans télécommande"],
+        ["Zip Navigator", "$1,999.99", "Télécommande, 100 à 200 m", "15,9 kg", "Télécommande sur parcours plats, petits coffres"],
+        ["Zip Navigator AT", "$2,149", "Télécommande, 5e roue", "16,8 kg", "Parcours pentus ou accidentés"],
+        ["Ai Navigator GPS+", "$2,499.99", "Télécommande, écran GPS", "17,7 kg", "Distances et base stable à cinq roues"],
+        ["Ai Navigator Halo", "$2,999", "Télécommande, GPS, Geo Protect", "15,1 kg", "Le plus de fonctions dans un pliage plus compact"],
+        ["Halo + Halo Eye", "$3,499", "Télécommande ou suivez-moi", "Halo 15,1 kg plus le capteur", "Marcher les mains libres"],
+      ] },
+      { type: "h2", text: "Lequel choisir" },
+      { type: "ul", items: [
+        "**Vous aimez pousser, mais détestez les côtes :** E-Boost.",
+        "**Vous voulez le moteur, mais pas de télécommande :** Zip X1 pour les parcours plats, Zip X5 s'il y a des pentes.",
+        "**Vous voulez marcher les mains libres :** Zip Navigator, ou l'AT si votre parcours a des dévers et des terrains accidentés.",
+        "**Vous voulez les distances sur le chariot :** Ai Navigator GPS+, ou le Halo pour Geo Protect, le cadre plus léger et la possibilité d'ajouter le Halo Eye.",
+      ] },
+      { type: "p", text: "Vous comparez aussi les marques? Consultez le [guide Motocaddy M1, M5 ou M7](/blog/motocaddy-m1-vs-m5-vs-m7) et notre [guide d'achat des chariots de golf électriques](/blog/best-electric-golf-push-carts-canada)." },
+      { type: "h2", text: "Choisir pendant l'hiver" },
+      { type: "p", text: "Décembre est un bon moment tranquille pour choisir le chariot de la prochaine saison. Quelques vérifications maintenant évitent un retour au printemps." },
+      { type: "ol", items: [
+        "Mesurez votre coffre et comparez-le avec les dimensions pliées indiquées sur la page produit.",
+        "Pensez à l'endroit où le chariot sera rangé. Notre guide sur le [remisage hivernal de la batterie](/blog/golf-trolley-lithium-battery-winter-storage) explique comment garder une batterie au lithium en santé jusqu'à l'ouverture.",
+        "Enregistrez le chariot auprès de MGI à la réception. Sur les pages Zip et Ai Navigator, c'est l'enregistrement qui active la couverture de 3 ans sur les pièces et de 3 ans sur la batterie.",
+        "Vérifiez votre total : c'est la livraison gratuite au Canada au-delà de $500, ce qui couvre tous les chariots MGI présentés ici. Les articles inutilisés dans leur emballage d'origine peuvent être retournés dans les 30 jours suivant la livraison. Les détails sont dans notre [FAQ](/faq) et sur la [page de garantie](/warranty).",
+      ] },
+    ],
+    faq: [
+      { q: "Les MGI Zip X1 et Zip X5 viennent-ils avec une télécommande?", a: "Non. Les deux se contrôlent à la poignée. Pour un MGI télécommandé, regardez le Zip Navigator, le Zip Navigator AT, l'Ai Navigator GPS+ ou l'Ai Navigator Halo." },
+      { q: "Quelle est la différence entre le Zip Navigator et le Zip Navigator AT?", a: "L'AT a deux roues avant et une 5e roue pour la stabilité dans les pentes et les terrains accidentés. Le Zip Navigator standard a une seule roue avant et il est environ 12 % plus léger et 25 % plus compact une fois plié." },
+      { q: "Peut-on ajouter le mode suivez-moi à n'importe quel chariot MGI?", a: "Non. Le capteur Halo Eye fonctionne seulement avec l'Ai Navigator Halo, et le Halo doit avoir le micrologiciel 2.1.5 ou plus récent. Il est vendu dans l'ensemble Ai Navigator Halo + Halo Eye." },
+      { q: "Quelle garantie ont les chariots MGI?", a: "Les Zip X1, Zip X5, Zip Navigator, Zip Navigator AT, Ai Navigator GPS+ et Halo sont couverts par MGI 3 ans sur les pièces et 3 ans sur la batterie et le chargeur, une fois enregistrés auprès de MGI. Le E-Boost a 2 ans sur chacun, et le Halo Eye a une garantie limitée distincte de 2 ans." },
+      { q: "La livraison est-elle gratuite pour un chariot MGI?", a: "Oui, au Canada. C'est la livraison gratuite au Canada au-delà de $500, et chaque chariot MGI que nous vendons dépasse $500. Tous les prix sont en CAD." },
+    ],
+  },
+};

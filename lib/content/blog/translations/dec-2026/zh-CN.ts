@@ -1,0 +1,83 @@
+import type { BlogTranslation } from "../../translation";
+
+/** December 2026 guides. Block shape mirrors the English posts exactly. */
+export const zhCNDec2026: Record<string, BlogTranslation> = {
+  "mgi-electric-golf-caddy-comparison": {
+    title: "MGI 电动高尔夫球车对比：E-Boost、Zip 与 Ai Navigator",
+    metaTitle: "MGI 电动高尔夫球车对比（2026）",
+    description: "对比 MGI 电动球车，从 E-Boost、Zip X1 到 Zip Navigator、Ai Navigator GPS+ 和 Halo，帮你选出合适的一台。",
+    excerpt: "我们有七款 MGI 球车和一套跟随套装，照片里看起来都差不多。真正的区别在于操控方式：助力按钮、把手、遥控器，或带 GPS 的遥控器。",
+    keywords: ["MGI 高尔夫球车", "MGI Zip Navigator", "MGI Ai Navigator Halo", "MGI Zip X5", "遥控高尔夫球车 加拿大", "电动高尔夫球车对比"],
+    imageAlt: "MGI Ai Navigator Halo 遥控高尔夫球车及其遥控器",
+    categoryLabel: "高尔夫",
+    body: [
+      { type: "p", text: "VerveaceSports 的 MGI 系列从 $599.99 的手推车到 $3,499 的跟随套装，照片里大多看起来差不多。真正重要的是怎么操控球车。有的只在上坡时帮忙，有的用把手操控，有的可以用遥控器驾驶，让你空手走路。" },
+      { type: "p", text: "本指南按这个顺序介绍整个系列。价格和参数来自我们的商品页面，于 2026 年 11 月 30 日核对，均以 CAD 计价。我们是 MGI 的授权零售商，所以下文的保修条款都是 MGI 自己的条款。" },
+      { type: "h2", text: "驾驶 MGI 的四种方式" },
+      { type: "ul", items: [
+        "**电动助力：**[E-Boost](/products/mgi-e-boost-pushcart)。像普通球车一样推着走，上坡时按住开关就有助力。",
+        "**把手操控：**[Zip X1](/products/mgi-zip-x1) 和 [Zip X5](/products/mgi-zip-x5)。电机出力，你走在旁边用把手掌握方向。没有遥控器。",
+        "**遥控操控：**[Zip Navigator](/products/mgi-zip-navigator) 和 [Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain)。全方向遥控器，遥控距离 100 到 200 m。",
+        "**遥控加 GPS：**[Ai Navigator GPS+](/products/mgi-ai-navigator-gps) 和 [Ai Navigator Halo](/products/mgi-ai-navigator-halo)。同类遥控器，另加 4 英寸彩色 GPS 触摸屏，收录约 40,000 个球场。",
+      ] },
+      { type: "p", text: "如果还在遥控球车和跟随球车之间犹豫，建议先读[遥控与跟随式高尔夫球车对比](/blog/remote-vs-follow-me-golf-caddy)。" },
+      { type: "h2", text: "E-Boost：带助力的手推车" },
+      { type: "p", text: "[E-Boost](/products/mgi-e-boost-pushcart)（$599.99）适合喜欢自己推车、但不想爬后九洞上坡的球手。它配备 240 W 无刷电机和 24 V、225 Wh 的 Click & Go 锂电池，拆掉电池后仍可当普通手推车使用。MGI 标称间歇助力约 18 洞，续航取决于电机使用频率、地形和气温。" },
+      { type: "p", text: "MGI 提供 2 年零件保修，电池和充电器保修 2 年。" },
+      { type: "h2", text: "Zip X1 与 Zip X5：走在旁边" },
+      { type: "p", text: "两款都使用 24 V、250 Wh 锂电池，最多 36 洞，配 230 W 电机，折叠后都是 70 × 47 × 42 cm。用把手掌握方向。" },
+      { type: "ul", items: [
+        "**[Zip X1](/products/mgi-zip-x1)，$999.99。** MGI 的入门款：9 档速度、固定前轮和可折叠的第 4 个轮子。不含电池重 10 kg，MGI 认为它在较平坦的球场上性价比更高。",
+        "**[Zip X5](/products/mgi-zip-x5)，$1,499.99。** 增加电子驻车制动、下坡速度控制、可锁定的万向前轮，以及 Controlled Distance 功能，可让球车自行前进 5 到 60 m。比 X1 重约 1.8 kg。",
+      ] },
+      { type: "p", text: "如果球场坡多，X5 的下坡控制和驻车制动值得多花这 $500。" },
+      { type: "h2", text: "Zip Navigator 与 Zip Navigator AT：用遥控器驾驶" },
+      { type: "p", text: "两款都配双 230 W 电机、最多 36 洞的 24 V 锂电池、下坡速度控制，以及帮助球车保持直线的 Gyroscope Straight Tracker。遥控器可前进、后退、左转、右转并调节速度，遥控距离 100 到 200 m。" },
+      { type: "ul", items: [
+        "**[Zip Navigator](/products/mgi-zip-navigator)，$1,999.99。** 一个万向前轮和可折叠的第 4 个轮子。比 AT 轻约 12%，折叠后小 25%，适合较平坦的球场和较小的后备箱。",
+        "**[Zip Navigator AT](/products/mgi-zip-navigator-at-all-terrain)，$2,149。** 两个万向前轮、可展开的第 5 个轮子和全地形后轮花纹，适合侧坡和不平的地面。MGI 建议只要使用球车就展开第 5 个轮子。",
+      ] },
+      { type: "h2", text: "Ai Navigator GPS+ 与 Halo：遥控加 GPS" },
+      { type: "p", text: "这两款加入 4 英寸彩色 GPS 触摸屏，收录约 40,000 个球场，把手上就能看码数。两款都是 IPX4，每次充电最多 36 洞。" },
+      { type: "ul", items: [
+        "**[Ai Navigator GPS+](/products/mgi-ai-navigator-gps)，$2,499.99。** 双 230 W 电机、在坡地更稳的五轮底盘、用于球场地图和计分的 MGI 应用，以及蓝牙手机通知。",
+        "**[Ai Navigator Halo](/products/mgi-ai-navigator-halo)，$2,999。** 无刷轮毂电机和 Geo Protect，在地图标注的障碍附近减速或停车。比 GPS+ 轻约 2.6 kg，折叠时轮子收起而不用拆下，遥控器用 USB-C 充电约 3 小时，GPS+ 约需 6 小时。",
+      ] },
+      { type: "p", text: "[Halo + Halo Eye 套装](/products/mgi-ai-navigator-halo-halo-eye-bundle)（$3,499）增加一个 LiDAR 传感器，提供 Follow Me、Return Home、Point-to-Point 和避障功能。Halo Eye 只适用于 Halo。" },
+      { type: "h2", text: "MGI 球车一览" },
+      { type: "table", caption: "VerveaceSports 的 MGI 电动高尔夫球车（价格为 CAD，2026 年 11 月 30 日）", head: ["型号", "价格", "操控方式", "含电池重量", "适合"], rows: [
+        ["E-Boost", "$599.99", "手推，带助力开关", "11.35 kg", "想在上坡时省力的步行球手"],
+        ["Zip X1", "$999.99", "把手，9 档", "12.1 kg", "较平坦的球场，第一台电动球车"],
+        ["Zip X5", "$1,499.99", "把手，驻车制动，Controlled Distance", "13.9 kg", "不要遥控器的丘陵球场"],
+        ["Zip Navigator", "$1,999.99", "遥控，100 到 200 m", "15.9 kg", "平坦球场用遥控，后备箱较小"],
+        ["Zip Navigator AT", "$2,149", "遥控，第 5 个轮子", "16.8 kg", "陡峭或不平的球场"],
+        ["Ai Navigator GPS+", "$2,499.99", "遥控，GPS 屏幕", "17.7 kg", "看码数，加上稳定的五轮底盘"],
+        ["Ai Navigator Halo", "$2,999", "遥控，GPS，Geo Protect", "15.1 kg", "功能最多，折叠更小"],
+        ["Halo + Halo Eye", "$3,499", "遥控或跟随", "Halo 15.1 kg 加传感器", "空手走路"],
+      ] },
+      { type: "h2", text: "该买哪一款" },
+      { type: "ul", items: [
+        "**喜欢自己推，但讨厌上坡：**E-Boost。",
+        "**想要电机，但不要遥控器：**平坦球场选 Zip X1，有坡选 Zip X5。",
+        "**想空手走路：**Zip Navigator；如果球场侧坡多、地面不平，选 AT。",
+        "**想在球车上看码数：**Ai Navigator GPS+；想要 Geo Protect、更轻的车架和加装 Halo Eye 的选项，就选 Halo。",
+      ] },
+      { type: "p", text: "也在比较品牌？请看 [Motocaddy M1、M5、M7 对比指南](/blog/motocaddy-m1-vs-m5-vs-m7) 和我们的[电动高尔夫球车选购指南](/blog/best-electric-golf-push-carts-canada)。" },
+      { type: "h2", text: "趁冬天挑选" },
+      { type: "p", text: "12 月是从容挑选下个球季球车的好时候。现在做几项检查，可以省去春天退货的麻烦。" },
+      { type: "ol", items: [
+        "量一下汽车后备箱，和商品页面上的折叠尺寸比较。",
+        "想好球车放在哪里。我们的[冬季电池存放](/blog/golf-trolley-lithium-battery-winter-storage)指南介绍了如何让锂电池健康地撑到开季。",
+        "收货后向 MGI 注册产品。Zip 和 Ai Navigator 的商品页面写明，注册后才会启用 3 年零件和 3 年电池保修。",
+        "看看订单总额：在加拿大满 $500 免运费，这里介绍的每款 MGI 球车都符合。未使用且保留原包装的商品可在送达后 30 天内退货。详情见我们的[常见问题](/faq)和[保修页面](/warranty)。",
+      ] },
+    ],
+    faq: [
+      { q: "MGI Zip X1 和 Zip X5 带遥控器吗？", a: "不带。两款都用把手操控。想要遥控款 MGI，可以看 Zip Navigator、Zip Navigator AT、Ai Navigator GPS+ 或 Ai Navigator Halo。" },
+      { q: "Zip Navigator 和 Zip Navigator AT 有什么区别？", a: "AT 有两个前轮和第 5 个轮子，在坡地和不平地面更稳。标准版 Zip Navigator 只有一个前轮，轻约 12%，折叠后小 25%。" },
+      { q: "任何 MGI 球车都能加装跟随功能吗？", a: "不能。Halo Eye 传感器只适用于 Ai Navigator Halo，而且 Halo 需要 2.1.5 或更新的固件。它以 Ai Navigator Halo + Halo Eye 套装形式销售。" },
+      { q: "MGI 球车有什么保修？", a: "Zip X1、Zip X5、Zip Navigator、Zip Navigator AT、Ai Navigator GPS+ 和 Halo 在向 MGI 注册后，享有 MGI 3 年零件保修，以及电池和充电器 3 年保修。E-Boost 各为 2 年，Halo Eye 另有 2 年有限保修。" },
+      { q: "MGI 球车免运费吗？", a: "在加拿大免运费。在加拿大满 $500 免运费，而我们销售的每款 MGI 球车都超过 $500。所有价格均为 CAD。" },
+    ],
+  },
+};

@@ -14,6 +14,7 @@ import { polarizedVsPhotochromicSportLenses } from "./posts/polarized-vs-photoch
 import { recordGolfRoundWithCameraGlasses } from "./posts/record-golf-round-with-camera-glasses";
 import { motocaddyM1VsM5VsM7 } from "./posts/motocaddy-m1-vs-m5-vs-m7";
 import { giftGuideGolfersCyclists } from "./posts/gift-guide-golfers-cyclists";
+import { mgiElectricGolfCaddyComparison } from "./posts/mgi-electric-golf-caddy-comparison";
 
 export type { BlogBlock, BlogPost } from "./types";
 export {
@@ -26,6 +27,7 @@ export {
 
 /** Newest first. */
 export const BLOG_POSTS: readonly BlogPost[] = [
+  mgiElectricGolfCaddyComparison,
   giftGuideGolfersCyclists,
   motocaddyM1VsM5VsM7,
   recordGolfRoundWithCameraGlasses,
