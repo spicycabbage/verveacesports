@@ -18,6 +18,12 @@ export type CartFeatureFlags = {
 
 /** Slug → feature flags from the MGI / Motocaddy / Volt Caddy comparison matrix. */
 export const CART_FEATURES_BY_SLUG: Record<string, CartFeatureFlags> = {
+  "volt-caddy-pro-l": {
+    followMe: false,
+    remote: true,
+    noRemote: false,
+    gps: false,
+  },
   "volt-caddy-pro-s": {
     followMe: false,
     remote: true,

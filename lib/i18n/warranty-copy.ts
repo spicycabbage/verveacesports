@@ -1456,7 +1456,8 @@ const VOLT: PolicyTemplate = {
     {
       title: "Warranty",
       body: [
-        "Volt Caddy electric push carts and eligible accessories are covered by the manufacturer warranty. Contact us with your proof of purchase and we will help coordinate service.",
+        "The Volt Caddy Pro-L is covered by a limited manufacturer warranty from the date of purchase against manufacturing defects that occur through normal use on a golf course: 24 months on cart parts, 24 months on battery chargers, 12 months on lithium batteries, and 12 months on the motor and control unit. Contact us with your proof of purchase and serial number (bottom of the motor unit) and we will help coordinate repair or replacement.",
+        "Not covered: accidental damage, misuse, abuse, neglect, or commercial use; starting the cart before the battery is fully locked in; alterations or repairs by unauthorized people; damage from continuing to run the cart after a known defect; water entering the control unit (including from pressure washing); damage from bunkers or other course hazards; and failure to follow the charging instructions or using a charger from an unauthorized supplier.",
       ],
     },
     {

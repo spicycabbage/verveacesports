@@ -413,10 +413,10 @@ const CHAT_UI: Record<Locale, ChatUiBySite> = {
 const VOLT_CHAT: Record<Locale, Omit<ChatUiStrings, keyof LiveAgentUi>> = {
   en: {
     title: "Support chat",
-    placeholder: "Ask about the Pro-S, shipping, returns…",
+    placeholder: "Ask about the Pro-L, shipping, returns…",
     send: "Send",
     welcome:
-      "Hi! I'm the Volt Caddy assistant. Ask me about the Pro-S remote push cart, accessories, Canadian shipping, returns, or your account.",
+      "Hi! I'm the Volt Caddy assistant. Ask me about the Pro-L remote push cart, accessories, Canadian shipping, returns, or your account.",
     thinking: "Thinking…",
     error: "Something went wrong. Try again or email {{supportEmail}}.",
     open: "Open support chat",
@@ -425,10 +425,10 @@ const VOLT_CHAT: Record<Locale, Omit<ChatUiStrings, keyof LiveAgentUi>> = {
   },
   nl: {
     title: "Supportchat",
-    placeholder: "Vraag over de Pro-S, verzending, retour…",
+    placeholder: "Vraag over de Pro-L, verzending, retour…",
     send: "Versturen",
     welcome:
-      "Hoi! Ik ben de Volt Caddy-assistent. Vraag me over de Pro-S, accessoires, verzending in Canada, retour of je account.",
+      "Hoi! Ik ben de Volt Caddy-assistent. Vraag me over de Pro-L, accessoires, verzending in Canada, retour of je account.",
     thinking: "Bezig met nadenken…",
     error: "Er ging iets mis. Probeer opnieuw of mail {{supportEmail}}.",
     open: "Open supportchat",
@@ -437,10 +437,10 @@ const VOLT_CHAT: Record<Locale, Omit<ChatUiStrings, keyof LiveAgentUi>> = {
   },
   fr: {
     title: "Chat d'assistance",
-    placeholder: "Question sur le Pro-S, la livraison, les retours…",
+    placeholder: "Question sur le Pro-L, la livraison, les retours…",
     send: "Envoyer",
     welcome:
-      "Bonjour ! Je suis l'assistant Volt Caddy. Posez vos questions sur le Pro-S, les accessoires, la livraison au Canada, les retours ou votre compte.",
+      "Bonjour ! Je suis l'assistant Volt Caddy. Posez vos questions sur le Pro-L, les accessoires, la livraison au Canada, les retours ou votre compte.",
     thinking: "Réflexion…",
     error: "Une erreur s'est produite. Réessayez ou écrivez à {{supportEmail}}.",
     open: "Ouvrir le chat",
@@ -449,10 +449,10 @@ const VOLT_CHAT: Record<Locale, Omit<ChatUiStrings, keyof LiveAgentUi>> = {
   },
   de: {
     title: "Support-Chat",
-    placeholder: "Frage zum Pro-S, Versand, Rückgabe…",
+    placeholder: "Frage zum Pro-L, Versand, Rückgabe…",
     send: "Senden",
     welcome:
-      "Hallo! Ich bin der Volt-Caddy-Assistent. Fragen Sie mich zum Pro-S, Zubehör, Versand in Kanada, Rückgabe oder Ihrem Konto.",
+      "Hallo! Ich bin der Volt-Caddy-Assistent. Fragen Sie mich zum Pro-L, Zubehör, Versand in Kanada, Rückgabe oder Ihrem Konto.",
     thinking: "Denke nach…",
     error: "Etwas ist schiefgelaufen. Erneut versuchen oder {{supportEmail}} schreiben.",
     open: "Support-Chat öffnen",
@@ -461,10 +461,10 @@ const VOLT_CHAT: Record<Locale, Omit<ChatUiStrings, keyof LiveAgentUi>> = {
   },
   "pt-PT": {
     title: "Chat de apoio",
-    placeholder: "Pergunte sobre o Pro-S, envio, devoluções…",
+    placeholder: "Pergunte sobre o Pro-L, envio, devoluções…",
     send: "Enviar",
     welcome:
-      "Olá! Sou o assistente Volt Caddy. Pergunte sobre o Pro-S, acessórios, envio no Canadá, devoluções ou a sua conta.",
+      "Olá! Sou o assistente Volt Caddy. Pergunte sobre o Pro-L, acessórios, envio no Canadá, devoluções ou a sua conta.",
     thinking: "A pensar…",
     error: "Algo correu mal. Tente de novo ou escreva para {{supportEmail}}.",
     open: "Abrir chat",
@@ -473,10 +473,10 @@ const VOLT_CHAT: Record<Locale, Omit<ChatUiStrings, keyof LiveAgentUi>> = {
   },
   es: {
     title: "Chat de soporte",
-    placeholder: "Pregunta sobre el Pro-S, envío, devoluciones…",
+    placeholder: "Pregunta sobre el Pro-L, envío, devoluciones…",
     send: "Enviar",
     welcome:
-      "Hola, soy el asistente de Volt Caddy. Pregúntame por el Pro-S, accesorios, envío en Canadá, devoluciones o tu cuenta.",
+      "Hola, soy el asistente de Volt Caddy. Pregúntame por el Pro-L, accesorios, envío en Canadá, devoluciones o tu cuenta.",
     thinking: "Pensando…",
     error: "Algo salió mal. Inténtalo de nuevo o escribe a {{supportEmail}}.",
     open: "Abrir chat",
@@ -485,10 +485,10 @@ const VOLT_CHAT: Record<Locale, Omit<ChatUiStrings, keyof LiveAgentUi>> = {
   },
   it: {
     title: "Chat di supporto",
-    placeholder: "Chiedi del Pro-S, spedizione, resi…",
+    placeholder: "Chiedi del Pro-L, spedizione, resi…",
     send: "Invia",
     welcome:
-      "Ciao! Sono l'assistente Volt Caddy. Chiedimi del Pro-S, degli accessori, della spedizione in Canada, dei resi o del tuo account.",
+      "Ciao! Sono l'assistente Volt Caddy. Chiedimi del Pro-L, degli accessori, della spedizione in Canada, dei resi o del tuo account.",
     thinking: "Sto pensando…",
     error: "Qualcosa è andato storto. Riprova o scrivi a {{supportEmail}}.",
     open: "Apri chat",
@@ -497,10 +497,10 @@ const VOLT_CHAT: Record<Locale, Omit<ChatUiStrings, keyof LiveAgentUi>> = {
   },
   ja: {
     title: "サポートチャット",
-    placeholder: "Pro-S、配送、返品について質問…",
+    placeholder: "Pro-L、配送、返品について質問…",
     send: "送信",
     welcome:
-      "こんにちは。Volt Caddyのアシスタントです。Pro-S、アクセサリー、カナダ国内配送、返品、アカウントについてご質問ください。",
+      "こんにちは。Volt Caddyのアシスタントです。Pro-L、アクセサリー、カナダ国内配送、返品、アカウントについてご質問ください。",
     thinking: "考えています…",
     error: "問題が発生しました。再試行するか {{supportEmail}} までご連絡ください。",
     open: "サポートチャットを開く",
@@ -509,10 +509,10 @@ const VOLT_CHAT: Record<Locale, Omit<ChatUiStrings, keyof LiveAgentUi>> = {
   },
   "zh-CN": {
     title: "支持聊天",
-    placeholder: "询问 Pro-S、配送、退货…",
+    placeholder: "询问 Pro-L、配送、退货…",
     send: "发送",
     welcome:
-      "您好！我是 Volt Caddy 助手。可解答 Pro-S、配件、加拿大配送、退货和账户相关问题。",
+      "您好！我是 Volt Caddy 助手。可解答 Pro-L、配件、加拿大配送、退货和账户相关问题。",
     thinking: "思考中…",
     error: "出错了。请重试或发送邮件至 {{supportEmail}}。",
     open: "打开支持聊天",

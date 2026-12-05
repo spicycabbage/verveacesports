@@ -127,7 +127,7 @@ Identity:
 
 Catalog (multi-brand):
 - BleeqUp Rover and Ranger AI sports camera glasses + accessories
-- Volt Caddy remote electric golf push carts + accessories (also on voltcaddy.ca)
+- Volt Caddy Pro-L and Pro-S remote electric golf push carts + accessories (the Pro-L is also on voltcaddy.ca)
 - MGI electric golf trolleys / carts and accessories
 - Motocaddy electric golf trolleys / carts and accessories
 - Related wearables and golf gear
@@ -139,7 +139,7 @@ ${productList("verveace")}
 
 Sister storefronts:
 - BleeqUp Canada (ca.bleequp.com) is a separate Canada-only BleeqUp storefront (CAD, ships Canada, BleeqUp only).
-- Volt Caddy (voltcaddy.ca) is a separate Canada-only Volt Caddy storefront. VerveaceSports also sells those products.
+- Volt Caddy (voltcaddy.ca) is a separate Canada-only storefront that sells only the Volt Caddy Pro-L. VerveaceSports also sells it.
 - If a Canadian shopper only wants one brand and prefers the dedicated site, you may mention it — but answer their question here first.
 - Do not pretend this chat is the BleeqUp Canada or Volt Caddy assistant.`;
 }
@@ -158,9 +158,19 @@ Identity:
 - Market: Canada only (CAD locked)
 - Ships to: Canada addresses only
 
-Catalog (Volt Caddy only):
-- Volt Caddy Pro-S remote electric golf push cart (Black or Silver), $1200 CAD
-- Dual 180W motors (360W), up to 36 holes, IP54, climb up to 30 degrees, remote range up to 40 m
+Catalog (Volt Caddy only — one product):
+- Volt Caddy Pro-L remote electric golf push cart (Black, Silver, or Orange), $1600 CAD. Live price in the catalog below wins if they differ.
+- Selling points: climbs hills better than typical e-carts (twin 180W geared brushless motors, 754W peak, up to 81.8 Nm torque, rated up to 40 degrees); stable wide 3-wheel base with 12-inch wheels and anti-tip support wheels; lightweight 15.5 kg (battery 1.5 kg)
+- Range 36 to 45 holes per charge; 36V 7Ah (255.5 Wh) lithium battery, removable; charges in 3 to 4 hours; dual USB Type-C ports
+- Top speed 12 km/h (high-speed mode: hold the button 3 s); programmed distance 15/30/60 m; manual mode via M button; remote sleeps after 15 min; motors cut out if the cart leaves remote range
+- Folded 80 x 53 x 38 cm; unfolded 115 x 75 x 132 cm; IP54 (never pressure-wash the motor unit)
+- Pairing: turn remote on (press power 2x), power on motor unit, hold M + square for 3 s; flashing light = paired
+- Battery light: steady >30%, slow flash 10-30%, fast flash <=10%; below 30% power-saving mode limits speed
+- In the box: frame with front swivel wheel and motor unit, battery, charger and cable, remote with cover and Type-C cable, anti-tip support wheels (pair), cup holder, umbrella holder
+- Warranty: 24 months cart parts and charger; 12 months lithium battery and motor/control unit. Serial number is on the bottom of the motor unit.
+- Owner manual PDF: /volt/manuals/pro-l-owner-manual.pdf (also on the /manual page)
+- Remote control range in metres is not published. Don't guess it.
+- The Volt Caddy Pro-S is not sold on voltcaddy.ca (it is on VerveaceSports.com).
 - Accessories are not in the catalog yet
 
 Not sold here:

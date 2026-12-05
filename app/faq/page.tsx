@@ -44,7 +44,7 @@ export default async function FaqPage() {
         });
   const intro = interpolate(
     site.id === "volt-ca"
-      ? "Setup, battery, remote, and warranty answers for the Volt Caddy Pro-S."
+      ? "Setup, battery, remote, and warranty answers for the Volt Caddy Pro-L."
       : site.id === "bleeq-ca"
         ? dict.faq.introBleeq
         : dict.faq.introVerveace,

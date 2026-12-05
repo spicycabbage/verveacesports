@@ -744,7 +744,7 @@ export const ja: Dictionary = {
       "カナダでBleeqUp RoverおよびRanger AIスポーツグラスを購入。公式正規販売店 — CAD価格、30日以内の返品無料。",
     voltTagline: "電動リモコンゴルフカート",
     voltDescription:
-      "カナダでVolt Caddy Pro-Sの電動リモコンゴルフプッシュカートを購入。CAD価格、30日間返品無料。",
+      "カナダでVolt Caddy Pro-Lの電動リモコンゴルフプッシュカートを購入。CAD価格、30日間返品無料。",
   },
 
   newsletter: {

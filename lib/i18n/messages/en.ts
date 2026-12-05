@@ -391,7 +391,7 @@ export const en: Dictionary = {
         items: [
           {
             q: "What do you sell?",
-            a: "VerveaceSports is a multi-brand sporting goods store. We sell BleeqUp Rover and Ranger AI sports camera glasses and accessories, the Volt Caddy Pro-S remote electric golf push cart, plus MGI and Motocaddy electric golf trolleys, caddies, and related golf gear.",
+            a: "VerveaceSports is a multi-brand sporting goods store. We sell BleeqUp Rover and Ranger AI sports camera glasses and accessories, Volt Caddy Pro-L and Pro-S remote electric golf push carts, plus MGI and Motocaddy electric golf trolleys, caddies, and related golf gear.",
           },
           {
             q: "Are you an authorized dealer?",
@@ -743,7 +743,7 @@ export const en: Dictionary = {
       "Buy BleeqUp Rover AI sports glasses in Canada. Official authorized retailer — CAD pricing and free 30-day returns.",
     voltTagline: "Electric Remote Golf Push Cart",
     voltDescription:
-      "Buy the Volt Caddy Pro-S remote electric golf push cart in Canada. CAD pricing and free 30-day returns.",
+      "Buy the Volt Caddy Pro-L remote electric golf push cart in Canada. CAD pricing and free 30-day returns.",
   },
 
   newsletter: {

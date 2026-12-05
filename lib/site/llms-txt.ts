@@ -147,7 +147,7 @@ function buildVoltLlmsTxt(site: SiteConfig): string {
 
 - Name: ${site.name}
 - Site: ${base}
-- Catalog: Volt Caddy Pro-S remote electric golf push cart only
+- Catalog: Volt Caddy Pro-L remote electric golf push cart only
 - Also sold on VerveaceSports (${siteBaseUrl(SITES.verveace)}), which also carries BleeqUp, MGI, and Motocaddy
 - Ships to: Canada only
 - Currency: CAD

@@ -1,7 +1,7 @@
 /** Shared Volt Caddy storefront nav. Header, mobile menu, and footer all read this. */
 export const VOLT_NAV = [
   { href: "/", label: "Home" },
-  { href: "/products", label: "Products" },
+  { href: "/products/volt-caddy-pro-l", label: "Pro-L" },
   { href: "/technologies", label: "Technologies" },
   { href: "/manual", label: "User Manual" },
   { href: "/returns", label: "Returns & Refunds" },

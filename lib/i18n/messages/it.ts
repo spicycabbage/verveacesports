@@ -747,7 +747,7 @@ export const it: Dictionary = {
       "Acquista gli occhiali sportivi AI BleeqUp Rover e Ranger in Canada. Rivenditore ufficiale autorizzato — prezzi in CAD e resi gratuiti entro 30 giorni.",
     voltTagline: "Carrello da golf elettrico telecomandato",
     voltDescription:
-      "Acquista il carrello da golf elettrico telecomandato Volt Caddy Pro-S in Canada. Prezzi in CAD e resi gratuiti entro 30 giorni.",
+      "Acquista il carrello da golf elettrico telecomandato Volt Caddy Pro-L in Canada. Prezzi in CAD e resi gratuiti entro 30 giorni.",
   },
 
   newsletter: {

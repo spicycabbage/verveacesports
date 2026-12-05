@@ -13,14 +13,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = siteBaseUrl(site);
   const products = await listSitemapProducts(site.id);
 
+  // Single-product storefronts redirect /products to the product page.
+  const hasCatalog = !site.productSlugs || site.productSlugs.length > 1;
+
   const staticEntries: MetadataRoute.Sitemap = [
     { url: base, changeFrequency: "daily", priority: 1 },
-    { url: `${base}/products`, changeFrequency: "daily", priority: 0.9 },
-    ...site.categories.map((category) => ({
-      url: `${base}/products?category=${category}`,
-      changeFrequency: "weekly" as const,
-      priority: 0.7,
-    })),
+    ...(hasCatalog
+      ? [
+          { url: `${base}/products`, changeFrequency: "daily" as const, priority: 0.9 },
+          ...site.categories.map((category) => ({
+            url: `${base}/products?category=${category}`,
+            changeFrequency: "weekly" as const,
+            priority: 0.7,
+          })),
+        ]
+      : []),
     ...(site.id === "volt-ca"
       ? [
           { url: `${base}/technologies`, changeFrequency: "monthly" as const, priority: 0.6 },

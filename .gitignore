@@ -53,3 +53,6 @@ next-env.d.ts
 _tmp_*
 *.tmp
 scripts/*.html
+
+# Raw Volt Caddy photo/video shoot (2 GB). Retouched copies live in public/catalog/volt/.
+/volt/

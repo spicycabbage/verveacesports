@@ -747,7 +747,7 @@ export const fr: Dictionary = {
       "Achetez les lunettes sport IA BleeqUp Rover et Ranger au Canada. Revendeur officiel agréé — prix en CAD et retours gratuits sous 30 jours.",
     voltTagline: "Chariot de golf électrique à télécommande",
     voltDescription:
-      "Achetez le chariot de golf électrique télécommandé Volt Caddy Pro-S au Canada. Prix en CAD et retours gratuits sous 30 jours.",
+      "Achetez le chariot de golf électrique télécommandé Volt Caddy Pro-L au Canada. Prix en CAD et retours gratuits sous 30 jours.",
   },
 
   newsletter: {

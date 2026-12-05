@@ -747,7 +747,7 @@ export const de: Dictionary = {
       "Kaufe BleeqUp Rover- und Ranger-KI-Sportbrillen in Kanada. Offizieller autorisierter Händler — Preise in CAD und 30 Tage kostenlose Rückgabe.",
     voltTagline: "Elektrischer Golf-Trolley mit Fernbedienung",
     voltDescription:
-      "Volt Caddy Pro-S elektrischer Golf-Trolley mit Fernbedienung in Kanada. Preise in CAD und 30 Tage kostenlose Rückgabe.",
+      "Volt Caddy Pro-L elektrischer Golf-Trolley mit Fernbedienung in Kanada. Preise in CAD und 30 Tage kostenlose Rückgabe.",
   },
 
   newsletter: {

@@ -747,7 +747,7 @@ export const ptPT: Dictionary = {
       "Compre óculos desportivos IA BleeqUp Rover e Ranger no Canadá. Revendedor oficial autorizado — preços em CAD e devoluções gratuitas em 30 dias.",
     voltTagline: "Trolley de golfe elétrico com comando",
     voltDescription:
-      "Compre o trolley de golfe elétrico com comando Volt Caddy Pro-S no Canadá. Preços em CAD e devoluções gratuitas em 30 dias.",
+      "Compre o trolley de golfe elétrico com comando Volt Caddy Pro-L no Canadá. Preços em CAD e devoluções gratuitas em 30 dias.",
   },
 
   newsletter: {

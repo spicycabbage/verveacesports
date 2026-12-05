@@ -1,80 +1,61 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { VoltArticle } from "@/components/volt/VoltArticle";
 import { requireVoltSite } from "@/lib/site/require-volt";
-
-const QUICK_START = [
-  {
-    href: "/volt/manuals/quick-start-en.pdf",
-    label: "Volt Caddy Pro-S — Quick Start Guide (English)",
-  },
-  {
-    href: "/volt/manuals/quick-start-fr.pdf",
-    label: "Volt Caddy Pro-S — Guide de démarrage (Français)",
-  },
-  {
-    href: "/volt/manuals/quick-start-zh.pdf",
-    label: "Volt Caddy Pro-S — 快速指南 (中文)",
-  },
-] as const;
-
-const OWNER = [
-  {
-    href: "/volt/manuals/owner-manual-en.pdf",
-    label: "Volt Caddy Pro-S — Owner Manual (English)",
-  },
-  {
-    href: "/volt/manuals/owner-manual-fr.pdf",
-    label: "Volt Caddy Pro-S — Manuel et Guide de l'Utilisateur (Français)",
-  },
-  {
-    href: "/volt/manuals/remote-charging.pdf",
-    label: "Remote charging instructions",
-  },
-] as const;
+import { PRO_L_MANUAL_COVER, PRO_L_MANUAL_PDF } from "@/lib/content/volt-pro-l";
 
 export async function generateMetadata(): Promise<Metadata> {
   await requireVoltSite();
   return {
     title: "User Manual",
-    description: "Volt Caddy Pro-S quick start guides, owner manuals, and remote charging instructions.",
+    description:
+      "Volt Caddy Pro-L owner manual and user guide: folding, battery, remote pairing, charging, warranty, and troubleshooting.",
     alternates: { canonical: "/manual" },
   };
 }
 
-function ManualLinks({ items }: { items: readonly { href: string; label: string }[] }) {
-  return (
-    <ul className="space-y-3">
-      {items.map((item) => (
-        <li key={item.href}>
-          <a href={item.href} download className="text-base font-medium text-primary hover:underline">
-            {item.label}
-          </a>
-        </li>
-      ))}
-    </ul>
-  );
-}
+const TOPICS = [
+  "Unboxing and components",
+  "Folding and unfolding the cart",
+  "Connecting and removing the battery",
+  "Installing the anti-tip support wheels",
+  "Starting the Pro-L and reading the battery indicator",
+  "Charging and maintenance",
+  "Pairing the remote control",
+  "Warranty, safety features, and troubleshooting",
+] as const;
 
 export default async function ManualPage() {
   await requireVoltSite();
 
   return (
-    <VoltArticle title="User Manual" intro="Download the Pro-S guides.">
-      <section className="space-y-4">
-        <ManualLinks items={QUICK_START} />
-        <img
-          src="/volt/manuals/start-guide.jpg"
-          alt="Volt Caddy Pro-S quick start guide cover"
-          className="h-auto w-full rounded-md"
-        />
-      </section>
-      <section className="space-y-4">
-        <ManualLinks items={OWNER} />
-        <img
-          src="/volt/manuals/owner-manual.jpg"
-          alt="Volt Caddy Pro-S owner manual cover"
-          className="h-auto w-full rounded-md"
-        />
+    <VoltArticle title="User Manual" intro="Volt Caddy Pro-L Owner's Manual & User Guide.">
+      <section className="grid items-start gap-6 sm:grid-cols-[220px_1fr]">
+        <a href={PRO_L_MANUAL_PDF} target="_blank" rel="noopener" className="block">
+          <Image
+            src={PRO_L_MANUAL_COVER}
+            alt="Volt Caddy Pro-L owner's manual cover"
+            width={641}
+            height={910}
+            sizes="220px"
+            className="h-auto w-full rounded-md border border-border shadow-sm"
+          />
+        </a>
+        <div>
+          <a
+            href={PRO_L_MANUAL_PDF}
+            download
+            className="inline-flex h-10 items-center rounded-md bg-primary px-4 text-sm font-semibold text-primary-foreground"
+          >
+            Download the Pro-L manual (PDF, 6.9 MB)
+          </a>
+          <p className="mt-4 font-medium text-foreground">Inside the manual:</p>
+          <ul className="mt-2 list-disc space-y-1 pl-5">
+            {TOPICS.map((t) => (
+              <li key={t}>{t}</li>
+            ))}
+          </ul>
+        </div>
       </section>
     </VoltArticle>
   );

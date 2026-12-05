@@ -76,7 +76,7 @@ export const FAQ_SECTIONS: FaqSection[] = [
       {
         question: "What do you sell?",
         answer:
-          "VerveaceSports is a multi-brand sporting goods store. We sell BleeqUp Rover and Ranger AI sports camera glasses and accessories, the Volt Caddy Pro-S remote electric golf push cart, plus MGI and Motocaddy electric golf trolleys, caddies, and related golf gear.",
+          "VerveaceSports is a multi-brand sporting goods store. We sell BleeqUp Rover and Ranger AI sports camera glasses and accessories, Volt Caddy Pro-L and Pro-S remote electric golf push carts, plus MGI and Motocaddy electric golf trolleys, caddies, and related golf gear.",
       },
       {
         question: "Are you an authorized dealer?",
@@ -283,98 +283,120 @@ export const BLEEQ_CA_FAQ_SECTIONS: FaqSection[] = [
 
 const VOLT_CA_FAQ_SECTIONS: FaqSection[] = [
   {
-    title: "Questions & Answers",
+    title: "Performance",
     items: [
       {
-        question: "What is the alignment direction for the motor unit and pushcart?",
+        question: "How many holes does the Pro-L get on one charge?",
         answer:
-          "When assembling the unit to the frame, the Volt logo must be facing upwards.",
-        images: [
-          {
-            src: "/volt/qa/alignment.jpg",
-            alt: "Motor unit mounted with the Volt logo facing up",
-          },
-        ],
+          "36 to 45 holes on a full charge. Steep, hilly courses and heavier bags use more power than flat terrain.",
       },
       {
-        question: "How long can the remote controller be used continuously?",
+        question: "How steep a hill can the Pro-L climb?",
         answer:
-          "The AAA version can be used for 5–10 games. The rechargeable lithium battery version can be used for about 40 games after a full charge.",
+          "It is rated for slopes up to 40 degrees. Twin 180W geared brushless motors (754W peak) deliver up to 81.8 Nm of torque, so it keeps climbing where many electric carts slow down.",
       },
       {
-        question: "How many games can the battery last after a full charge?",
+        question: "How stable is it on side slopes and descents?",
         answer:
-          "A full charge can cover three games on a regular course. Mountainous terrain and slope change that.",
+          "The Pro-L sits on a wide three-wheel base with 12-inch wheels, and it comes with a pair of anti-tip support wheels for steep or uneven ground.",
       },
+      {
+        question: "How much does it weigh, and how small does it fold?",
+        answer:
+          "15.5 kg including the drive and accessories (the battery is 1.5 kg). Folded, it measures 80 × 53 × 38 cm.",
+      },
+      {
+        question: "How fast does it go?",
+        answer:
+          "Up to 12 km/h. Hold the high-speed button on the remote for 3 seconds to enter high-speed mode (the indicator turns solid blue); hold it again for 3 seconds to exit.",
+      },
+      {
+        question: "Can I use it in the rain?",
+        answer:
+          "It is rated IP54 for water and dust, so light rain is fine, but limit exposure where you can. Never clean the motor unit with a pressure washer.",
+      },
+    ],
+  },
+  {
+    title: "Battery & charging",
+    items: [
       {
         question: "How long does the battery take to charge?",
-        answer: "About 3 to 3.5 hours for a full charge.",
-      },
-      {
-        question: "What is the remote control distance?",
         answer:
-          "The safe remote-control distance is 60 yards. In open, obstacle-free terrain it can extend past 80 yards. Keep the cart in line of sight. If slope or interference drops the signal, the cart locks until the signal returns.",
+          "3 to 4 hours. Plug the charger into the motor unit: its light turns red while charging and green when full. Unplug it once charging is complete.",
       },
       {
-        question: "Can the clamps be adjusted for tightness?",
+        question: "How do I remove and install the battery?",
         answer:
-          "Yes. Adjust them with a screwdriver while they are detached. Recheck tightness after several rounds so they do not loosen on a climb or after a bump.",
+          "Always power the unit off first. To remove it, push the spring button and take out the battery as it pops out. To install, position the battery on the bottom of the motor unit opposite the lock button and push the handle down until it connects. Make sure it is locked before you play.",
       },
       {
-        question: "Should I fold and store the frame without removing the support wheel?",
+        question: "What does the battery light mean?",
         answer:
-          "No. Leaving the support wheel on can damage the wheel or press on non-metal parts.",
-        images: [
-          {
-            src: "/volt/qa/fold-support-wheel.png",
-            alt: "Fold the frame only after the support wheel is removed",
-          },
-        ],
+          "Steady light: above 30%. Slow flashing: 10–30%. Fast flashing: 10% or less. Below 30% the cart enters power-saving mode and limits its speed. On steep climbs or descents the reading can jump around, then returns to normal on flat ground.",
       },
       {
-        question: "How do I power the remote controller on and off?",
-        answer:
-          "Press the power button twice to turn it on. Press and hold the power button for 10 seconds to turn it off.",
-      },
-      {
-        question: "How do I re-pair the remote after it loses connection?",
-        answer:
-          "Within ten seconds of turning the unit on, press and hold the M button and the square button together. A flashing light on the battery display means pairing succeeded.",
-        images: [
-          {
-            src: "/volt/qa/repair-remote.png",
-            alt: "Remote buttons used to re-pair: M and the square button",
-          },
-          {
-            src: "/volt/qa/battery-recommended.jpg",
-            alt: "Recommended remote-control battery",
-            caption: "Recommended battery for the remote.",
-          },
-          {
-            src: "/volt/qa/battery-not-recommended.png",
-            alt: "Battery that should not be used in the remote",
-            caption: "Do not use this battery in the remote.",
-          },
-        ],
-      },
-      {
-        question: "What does the lightning light on the motor unit mean?",
-        answer:
-          "It shows battery level. The reading can drop quickly on a steep climb or under load, then recover on flat ground. Consumption also rises as voltage falls.",
-      },
-      {
-        question: "What is the warranty period?",
-        answer: "The cart has a 2-year warranty. The battery has a 1-year warranty.",
-      },
-      {
-        question: "What slope can it climb?",
-        answer:
-          "Up to 30 degrees, using the two 180W motors.",
+        question: "Can I charge my phone from the cart?",
+        answer: "Yes. The battery has dual USB Type-C ports for phones and other devices.",
       },
       {
         question: "Does the battery need charging during winter storage?",
         answer:
-          "Store the battery at room temperature and charge it every three months. Lithium packs, remote or main battery, should be charged at least once every 90 days when they are not in use.",
+          "Store the battery in a cool, dry place at room temperature and charge it at least once every 90 days when it is not in use. The same goes for the remote.",
+      },
+    ],
+  },
+  {
+    title: "Remote control",
+    items: [
+      {
+        question: "How do I turn the remote on and off?",
+        answer:
+          "Press the power button 2 times to turn it on. Press and hold it for 2 seconds to turn it off. The remote goes to sleep after 15 minutes of inactivity.",
+      },
+      {
+        question: "How do I pair the remote with the cart?",
+        answer:
+          "Turn on the remote, then press the power button on the motor unit. While the light flashes (about 3 seconds), hold the M and □ buttons together for 3 seconds. A flashing indicator confirms the remote is paired.",
+      },
+      {
+        question: "Can the cart drive ahead on its own?",
+        answer:
+          "Yes. Programmed distance sends the cart 15, 30, or 60 m ahead with one press.",
+      },
+      {
+        question: "What is manual mode?",
+        answer:
+          "Press M on the remote to switch between remote-control mode and manual mode. Use manual mode to push the cart yourself in tight, busy, or dangerous areas.",
+      },
+      {
+        question: "What happens if the cart goes out of range?",
+        answer:
+          "Power to the motors is cut automatically until the remote is back in range.",
+      },
+      {
+        question: "The cart isn't responding to the remote. What should I try?",
+        answer:
+          "Check that the remote is on (press the power button 2 times if it went to sleep), press M to make sure it isn't in manual mode, re-pair it by holding M + □ for 3 seconds, and charge the remote. If the cart won't start at all, charge the main battery and reconnect it to the motor unit.",
+      },
+    ],
+  },
+  {
+    title: "Warranty & service",
+    items: [
+      {
+        question: "What is the warranty?",
+        answer:
+          "24 months on cart parts and the battery charger. 12 months on the lithium battery and on the motor and control unit. Accidental damage, misuse, water damage, and commercial use are not covered.",
+      },
+      {
+        question: "Where is the serial number?",
+        answer:
+          "On the bottom of the motor unit. Have it ready when you contact us for service.",
+      },
+      {
+        question: "Where can I get the manual?",
+        answer: "Download the Pro-L owner's manual from the User Manual page.",
       },
     ],
   },

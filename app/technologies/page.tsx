@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { VoltArticle } from "@/components/volt/VoltArticle";
 import { requireVoltSite } from "@/lib/site/require-volt";
+import { PRO_L_FEATURES, PRO_L_SPECS, PRO_L_TECH_INTRO } from "@/lib/content/volt-pro-l";
 
 export async function generateMetadata(): Promise<Metadata> {
   await requireVoltSite();
   return {
     title: "Technologies",
     description:
-      "Volt Caddy LiFePo4 battery system and dual 180W motor control: range, charging, braking, and downhill speed control.",
+      "Volt Caddy Pro-L technology: twin geared brushless motors rated for 40° climbs, a 36–45 hole lithium battery, a stable three-wheel frame, and a 15.5 kg folding design.",
     alternates: { canonical: "/technologies" },
   };
 }
@@ -16,54 +18,32 @@ export default async function TechnologiesPage() {
   await requireVoltSite();
 
   return (
-    <VoltArticle title="Technologies">
+    <VoltArticle title="Technologies" intro={PRO_L_TECH_INTRO}>
+      {PRO_L_FEATURES.map((f) => (
+        <section key={f.image}>
+          <h2 className="text-lg font-semibold text-foreground">{f.title}</h2>
+          <p className="mt-2">{f.body}</p>
+          <div className="relative mt-4 aspect-square w-full overflow-hidden rounded-md bg-white sm:aspect-[4/3]">
+            <Image
+              src={f.image}
+              alt={f.alt}
+              fill
+              sizes="(max-width: 768px) 100vw, 768px"
+              className="object-contain"
+            />
+          </div>
+        </section>
+      ))}
       <section>
-        <h2 className="text-lg font-semibold text-foreground">Battery Technology</h2>
-        <div className="mt-2 space-y-3">
-          <p>
-            Volt Caddy battery system uses a Lithium Iron Phosphate (LiFePo4) pack with an
-            integrated battery management system. On the Pro-S it is built for up to 36 holes on
-            one charge under normal play, and a full charge takes less than 4 hours.
-          </p>
-          <img
-            src="/volt/tech/battery-pack.jpg"
-            alt="Electric remote golf push cart battery"
-            className="h-auto w-full rounded-md"
-          />
-          <p>
-            The battery detaches for charging and travel. An external USB Type-C port charges a
-            phone during the round. The pack is specified for −20°C to 60°C. Lithium batteries
-            include a 2-year warranty. Warranty terms apply.
-          </p>
-          <img
-            src="/volt/tech/battery-detach.jpg"
-            alt="Detachable motorized golf cart battery"
-            className="h-auto w-full rounded-md"
-          />
-        </div>
-      </section>
-      <section>
-        <h2 className="text-lg font-semibold text-foreground">Motor and Control System</h2>
-        <p className="mt-2">
-          Quiet dual motors, 36V and 360W (2 × 180W), with the onboard control system:
-        </p>
-        <ul className="mt-3 list-disc space-y-1 pl-5">
-          <li>Smart braking</li>
-          <li>Downhill speed control</li>
-          <li>Smooth start</li>
-          <li>Programmed distance, 15 to 30 yards</li>
-          <li>Speed modes from 5 to 9 km/h</li>
-        </ul>
-        <img
-          src="/volt/tech/motor-system.webp"
-          alt="Dual-motor control system"
-          className="mt-4 h-auto w-full rounded-md"
-        />
-        <img
-          src="/volt/tech/motor-detail.jpg"
-          alt="Electric golf cart motor"
-          className="mt-4 h-auto w-full rounded-md"
-        />
+        <h2 className="text-lg font-semibold text-foreground">Specifications</h2>
+        <dl className="mt-3 divide-y divide-border border-y border-border">
+          {PRO_L_SPECS.map((s) => (
+            <div key={s.label} className="flex justify-between gap-4 py-2">
+              <dt>{s.label}</dt>
+              <dd className="text-right font-medium text-foreground">{s.value}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
     </VoltArticle>
   );

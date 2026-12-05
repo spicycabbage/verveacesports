@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { cookies } from "next/headers";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { ProductFilters } from "@/components/product/ProductFilters";
 import { ProductGrid } from "@/components/product/ProductGrid";
 import { AiGlassesHero, AiGlassesVideoGallery } from "@/components/product/ai-glasses/AiGlassesShowcase";
@@ -69,6 +69,11 @@ export default async function ProductsPage({
   const locale = parseLocaleCookie(cookieStore.get(LOCALE_COOKIE)?.value);
   const dict = getDictionary(locale);
   const sp = await searchParams;
+
+  // Single-product storefronts (voltcaddy.ca) have no catalog to browse.
+  if (site.productSlugs?.length === 1) {
+    redirect(`/products/${site.productSlugs[0]}`);
+  }
 
   if (sp.category && !categoryAllowedOnSite(site, sp.category)) {
     notFound();

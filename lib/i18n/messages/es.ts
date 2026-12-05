@@ -748,7 +748,7 @@ export const es: Dictionary = {
       "Compra gafas deportivas IA BleeqUp Rover y Ranger en Canadá. Distribuidor oficial autorizado — precios en CAD y devoluciones gratuitas en 30 días.",
     voltTagline: "Carro de golf eléctrico con mando",
     voltDescription:
-      "Compra el carro de golf eléctrico con mando Volt Caddy Pro-S en Canadá. Precios en CAD y devoluciones gratuitas en 30 días.",
+      "Compra el carro de golf eléctrico con mando Volt Caddy Pro-L en Canadá. Precios en CAD y devoluciones gratuitas en 30 días.",
   },
 
   newsletter: {

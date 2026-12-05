@@ -36,7 +36,15 @@ export type SiteConfig = {
    * (or whose `products.brand` matches).
    */
   brand: string | null;
+  /**
+   * Exact storefront allowlist. Null sells everything `categories` + `brand`
+   * allow; a list narrows the site to just those slugs (Volt sells one cart).
+   */
+  productSlugs: readonly string[] | null;
 };
+
+/** The one product voltcaddy.ca sells. */
+export const VOLT_PRO_L_SLUG = "volt-caddy-pro-l";
 
 function catalogNav(slug: string): string {
   return `/catalog/nav/${slug}.webp`;
@@ -130,6 +138,7 @@ export const SITES: Record<SiteId, SiteConfig> = {
     // Bumped to v3 so the closeable expo popup re-shows after the mobile close-button fix.
     newsletterDismissedKey: "verveacesports_newsletter_dismissed_v3",
     brand: null,
+    productSlugs: null,
     rangerProducts: [...ROVER_LINEUP, ...RANGER_LINEUP],
     accessoryProducts: [
       ...ROVER_ACCESSORIES,
@@ -185,6 +194,7 @@ export const SITES: Record<SiteId, SiteConfig> = {
     // Bumped to v3 so the closeable expo popup re-shows after the mobile close-button fix.
     newsletterDismissedKey: "bleeq_ca_newsletter_dismissed_v3",
     brand: null,
+    productSlugs: null,
     rangerProducts: [...ROVER_LINEUP, ...RANGER_LINEUP],
     accessoryProducts: [
       ...ROVER_ACCESSORIES,
@@ -227,7 +237,7 @@ export const SITES: Record<SiteId, SiteConfig> = {
     shortName: "Volt",
     tagline: "Electric Remote Golf Push Cart",
     description:
-      "Buy the Volt Caddy Pro-S remote electric golf push cart in Canada. CAD pricing and free 30-day returns.",
+      "Buy the Volt Caddy Pro-L remote electric golf push cart in Canada: climbs 40° hills, 36–45 holes per charge, 15.5 kg. CAD pricing and free 30-day returns.",
     supportEmail: "info@voltcaddy.com",
     freeShippingOver: 500,
     categories: ["electric-carts"],
@@ -238,12 +248,14 @@ export const SITES: Record<SiteId, SiteConfig> = {
     newsletterSubscribedKey: "volt_ca_newsletter_subscribed_v1",
     newsletterDismissedKey: "volt_ca_newsletter_dismissed_v1",
     brand: "volt-caddy",
+    // voltcaddy.ca is a single-product store. The Pro-S stays on Verveace only.
+    productSlugs: [VOLT_PRO_L_SLUG],
     rangerProducts: [
       {
-        slug: "volt-caddy-pro-s",
-        label: "Pro-S Remote Pushcart",
-        shortLabel: "Pro-S",
-        image: "/catalog/volt/pro-s-01-sq.webp",
+        slug: VOLT_PRO_L_SLUG,
+        label: "Pro-L Remote Pushcart",
+        shortLabel: "Pro-L",
+        image: "/catalog/volt/pro-l-01-sq.webp",
       },
     ],
     accessoryProducts: [],
@@ -312,6 +324,7 @@ export function siteAllowsProduct(
   product: { category: string; slug: string; brand?: string | null },
 ): boolean {
   if (!siteAllowsCategory(site, product.category)) return false;
+  if (site.productSlugs && !site.productSlugs.includes(product.slug)) return false;
   if (!site.brand) return true;
   return product.brand === site.brand || product.slug.startsWith(`${site.brand}-`);
 }

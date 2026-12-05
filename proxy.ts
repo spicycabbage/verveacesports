@@ -87,6 +87,17 @@ export async function proxy(request: NextRequest) {
     return NextResponse.redirect(url);
   }
 
+  // Single-product storefronts (voltcaddy.ca): /products has nothing to browse.
+  // Real 308 here — a redirect() inside the streamed page would be a 200 shell.
+  if (url.pathname === "/products") {
+    const onlySlugs = getSiteFromRequest(request).productSlugs;
+    if (onlySlugs?.length === 1) {
+      url.pathname = `/products/${onlySlugs[0]}`;
+      url.search = "";
+      return NextResponse.redirect(url, 308);
+    }
+  }
+
   // Nonce-based CSP, Report-Only for now (lib/security/csp.ts). Next reads the
   // nonce from the CSP *request* header and applies it to its own inline/bundle
   // scripts; updateSession forwards the mutated request headers to the render.

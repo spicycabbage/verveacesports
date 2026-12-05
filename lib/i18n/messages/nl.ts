@@ -748,7 +748,7 @@ export const nl: Dictionary = {
       "Koop BleeqUp Rover- en Ranger-AI-sportbrillen in Canada. Officiële erkende verkoper — prijzen in CAD en 30 dagen gratis retour.",
     voltTagline: "Elektrische golftrolley met afstandsbediening",
     voltDescription:
-      "Koop de Volt Caddy Pro-S elektrische golftrolley met afstandsbediening in Canada. Prijzen in CAD en 30 dagen gratis retour.",
+      "Koop de Volt Caddy Pro-L elektrische golftrolley met afstandsbediening in Canada. Prijzen in CAD en 30 dagen gratis retour.",
   },
 
   newsletter: {

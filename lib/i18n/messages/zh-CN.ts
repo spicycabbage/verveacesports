@@ -733,7 +733,7 @@ export const zhCN: Dictionary = {
       "在加拿大购买 BleeqUp Rover 与 Ranger AI 运动眼镜。官方授权经销商 — CAD 定价，30 天免费退货。",
     voltTagline: "电动遥控高尔夫球车",
     voltDescription:
-      "在加拿大购买 Volt Caddy Pro-S 电动遥控高尔夫推车。加元标价，30 天免费退货。",
+      "在加拿大购买 Volt Caddy Pro-L 电动遥控高尔夫推车。加元标价，30 天免费退货。",
   },
 
   newsletter: {
